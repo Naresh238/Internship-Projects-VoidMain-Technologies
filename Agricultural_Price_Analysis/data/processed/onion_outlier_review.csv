@@ -1,0 +1,254 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code,Duplicate_Record,Modal_Below_Min,Modal_Above_Max,Extreme_Price,Very_Low_Price
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-03,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-04,55250.0,55300.0,55280.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-06,51000.0,51080.0,51040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-07,46750.0,46800.0,46780.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-08,55250.0,55300.0,55280.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-10,51000.0,51080.0,51040.0,23,False,False,False,True,False
+Kerala,Kozhikode (Calicut),Vengeri (Kozhikode),Onion,Onion,FAQ,2025-01-10,3200.0,0.0,3500.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-11,55250.0,55300.0,55280.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-13,51000.0,51080.0,51040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-14,46750.0,46800.0,46780.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-15,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-16,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-17,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-18,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-20,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Haryana,Fatehabad,Tohana (New Veg Market),Onion,Onion,Non-FAQ,2025-01-22,0.0,0.0,2600.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-22,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-23,29250.0,29300.0,29280.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-24,27000.0,27080.0,27040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-25,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-26,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-27,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-28,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-29,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-30,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Kottayam,Kottayam,Onion,Big,FAQ,2025-01-31,4400.0,0.0,4600.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-01-31,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-01,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-02,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Uttar Pradesh,Farukhabad,Kamlaganj,Onion,Red,FAQ,2025-02-02,2000.0,0.0,2010.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-03,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-04,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-05,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-06,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-07,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-10,24750.0,24800.0,24780.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-11,22500.0,22580.0,22540.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-12,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-13,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-14,24750.0,24800.0,24780.0,23,False,False,False,True,False
+Punjab,Amritsar,Rayya,Onion,Red,FAQ,2025-02-15,3200.0,0.0,3200.0,23,False,False,True,False,False
+Punjab,Amritsar,Rayya,Onion,Red,Non-FAQ,2025-02-15,1700.0,0.0,1700.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-17,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Bihar,Jehanabad,Jehanabad,Onion,White,FAQ,2025-02-18,280000.0,300000.0,300000.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-18,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Punjab,Mohali,Banur,Onion,Other,Non-FAQ,2025-02-18,0.0,0.0,1040.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-19,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-20,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Bihar,Jehanabad,Jehanabad,Onion,White,FAQ,2025-02-21,250000.0,300000.0,300000.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-21,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-22,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-24,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-25,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-26,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-27,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-02-28,48000.0,48080.0,48040.0,23,False,False,False,True,False
+West Bengal,Puruliya,Balarampur,Onion,Other,FAQ,2025-02-28,2400.0,0.0,2800.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-01,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-02,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-03,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-04,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-05,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-06,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-07,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-08,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-09,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-10,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-11,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-12,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-14,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-15,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Tripura,North Tripura,Kadamtala,Onion,Onion,FAQ,2025-03-15,2600.0,0.0,2650.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-16,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-17,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-18,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-19,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-20,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-21,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-22,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-24,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-25,44000.0,44080.0,44040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-26,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Rajasthan,Jaipur Rural,Bassi,Onion,Other,Non-FAQ,2025-03-26,4600.0,0.0,4700.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-27,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-03-29,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-04-01,40000.0,40080.0,40040.0,23,False,False,False,True,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-04-02,52000.0,52080.0,52040.0,23,False,False,False,True,False
+Kerala,Ernakulam,Perumbavoor,Onion,Onion,FAQ,2025-04-02,2500.0,0.0,3000.0,23,False,False,True,False,False
+Kerala,Thiruvananthapuram,Pothencode,Onion,Other,FAQ,2025-04-03,48000.0,48080.0,48040.0,23,False,False,False,True,False
+Madhya Pradesh,Sagar,Deori,Onion,2nd Sort,FAQ,2025-04-05,8.0,8.0,8.0,23,False,False,False,False,True
+Tamil Nadu,Namakkal,Paramathivelur (Uzhavar Sandhai ),Onion,Bellary,Local,2025-04-06,3500.0,44000.0,44000.0,23,False,False,False,True,False
+Rajasthan,Jaipur Rural,Bassi,Onion,Other,Non-FAQ,2025-04-19,2400.0,0.0,2600.0,23,False,False,True,False,False
+Uttar Pradesh,Sonbhadra,Dudhi,Onion,Onion,FAQ,2025-04-25,1400.0,0.0,1500.0,23,False,False,True,False,False
+Kerala,Malappuram,Manjeri,Onion,Other,FAQ,2025-05-06,1750.0,0.0,1800.0,23,False,False,True,False,False
+Madhya Pradesh,Shajapur,Kalapipal,Onion,Onion,FAQ,2025-05-23,50.0,501.0,50.0,23,False,False,False,False,True
+Kerala,Alappuzha,Aroor,Onion,Big,FAQ,2025-05-26,2200.0,0.0,2300.0,23,False,False,True,False,False
+Kerala,Thirssur,Chavakkad,Onion,Other,FAQ,2025-05-26,1900.0,0.0,2800.0,23,False,False,True,False,False
+Kerala,Ernakulam,Broadway market,Onion,1st Sort,Non-FAQ,2025-05-28,2200.0,0.0,2400.0,23,False,False,True,False,False
+Madhya Pradesh,Mandsaur,Mandsaur,Onion,Onion,Non-FAQ,2025-05-28,50.0,817.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Ratlam,A lot,Onion,Onion,FAQ,2025-05-31,50.0,451.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Ratlam,A lot,Onion,Onion,FAQ,2025-06-04,50.0,461.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Ratlam,A lot,Onion,Onion,FAQ,2025-06-05,50.0,410.0,50.0,23,False,False,False,False,True
+Uttar Pradesh,Maharajganj,Gadaura,Onion,Red,FAQ,2025-06-05,1200.0,0.0,1300.0,23,False,False,True,False,False
+Odisha,Boudh,Boudh,Onion,Other,FAQ,2025-06-11,0.0,0.0,3000.0,23,False,False,True,False,False
+Madhya Pradesh,Sagar,Malthone,Onion,Local,FAQ,2025-06-21,90.0,90.0,90.0,23,False,False,False,False,True
+Tamil Nadu,Thiruvellore,Naravarikuppam (Uzhavar Sandhai ),Onion,Bellary,Local,2025-07-05,3000.0,0.0,3000.0,23,False,False,True,False,False
+Bihar,Jehanabad,Jehanabad,Onion,White,FAQ,2025-07-23,160000.0,170000.0,160000.0,23,False,False,False,True,False
+Kerala,Thirssur,Wadakkanchery,Onion,Onion,FAQ,2025-07-27,3000.0,0.0,3400.0,23,False,False,True,False,False
+Uttar Pradesh,Meerut,Sardhana,Onion,Red,Non-FAQ,2025-08-02,1300.0,0.0,1400.0,23,False,False,True,False,False
+Uttar Pradesh,Meerut,Sardhana,Onion,Red,FAQ,2025-08-02,1300.0,0.0,1400.0,23,False,False,True,False,False
+Maharashtra,Pune,Junnar (Alephata),Onion,Other,Local,2025-08-19,10000.0,55000.0,25000.0,23,False,False,False,True,False
+Uttar Pradesh,Meerut,Meerut,Onion,Red,FAQ,2025-08-19,1270.0,0.0,1370.0,23,False,False,True,False,False
+Punjab,Ludhiana,Doraha,Onion,Other,FAQ,2025-08-28,2000.0,0.0,2000.0,23,False,False,True,False,False
+Madhya Pradesh,Neemuch,Neemuch,Onion,Onion,FAQ,2025-09-02,50.0,112.0,50.0,23,False,False,False,False,True
+Odisha,Sonepur,Pandkital,Onion,Other,Non-FAQ,2025-09-08,2100.0,0.0,2200.0,23,False,False,True,False,False
+Madhya Pradesh,Neemuch,Neemuch,Onion,Onion,FAQ,2025-09-16,50.0,361.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Ratlam,Ratlam,Onion,Onion,FAQ,2025-09-16,50.0,1361.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Neemuch,Neemuch,Onion,Onion,FAQ,2025-09-17,50.0,801.0,50.0,23,False,False,False,False,True
+Madhya Pradesh,Ratlam,A lot,Onion,Onion,FAQ,2025-09-20,50.0,670.0,80.0,23,False,False,False,False,True
+NCT of Delhi,Delhi,Shahdara,Onion,Other,FAQ,2025-09-21,1100.0,0.0,1200.0,23,False,False,True,False,False
+Madhya Pradesh,Ratlam,Ratlam,Onion,Onion-Organic,FAQ,2025-09-23,10.0,10.0,10.0,23,False,False,False,False,True
+Madhya Pradesh,Hoshangabad,Itarsi (F&V),Onion,Onion,Non-FAQ,2025-10-04,0.0,0.0,1100.0,23,False,False,True,False,False
+Kerala,Kozhikode (Calicut),Perambra,Onion,Other,FAQ,2025-10-07,1900.0,0.0,2000.0,23,False,False,True,False,False
+Madhya Pradesh,Ratlam,A lot APMC,Onion,Onion,FAQ,2025-12-03,0.5,129.0,0.9,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Nasik,Local,2025-12-04,34.0,34.0,34.0,23,False,False,False,False,True
+Goa,North Goa,Mapusa APMC,Onion,Onion,FAQ,2025-12-05,0.09,0.14,0.115,23,False,False,False,False,True
+Goa,North Goa,Mapusa APMC,Onion,Onion,FAQ,2025-12-06,0.09,0.14,0.115,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Onion,Local,2025-12-07,30.0,30.0,30.0,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Onion,Medium,2025-12-08,30.0,30.0,30.0,23,False,False,False,False,True
+Goa,North Goa,Mapusa APMC,Onion,Onion,FAQ,2025-12-12,0.1,0.17,0.135,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Onion,Grade A,2025-12-13,50.0,50.0,50.0,23,False,False,False,False,True
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-16,2000.0,3400.0,1500.0,23,False,True,False,False,False
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Onion,Onion,FAQ,2025-12-18,20.0,1270.0,70.0,23,False,False,False,False,True
+Uttar Pradesh,Siddharth Nagar,Bansi APMC,Onion,Red,Medium,2025-12-18,20.0,20.0,20.0,23,False,False,False,False,True
+Madhya Pradesh,Neemuch,Manasa APMC,Onion,Onion,Non-FAQ,2025-12-18,50.0,700.0,50.0,23,False,False,False,False,True
+Goa,North Goa,Mapusa APMC,Onion,Onion,FAQ,2025-12-20,0.15,0.2,0.175,23,False,False,False,False,True
+Assam,Bongaigaon,Bijni APMC,Onion,Onion,FAQ,2025-12-20,30000.0,32000.0,31000.0,23,False,False,False,True,False
+Punjab,Patiala,Samana APMC,Onion,Nasik,Grade A,2025-12-20,40.0,40.0,40.0,23,False,False,False,False,True
+Assam,Bongaigaon,Bijni APMC,Onion,Onion,FAQ,2025-12-21,27000.0,29000.0,28000.0,23,False,False,False,True,False
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Onion,Onion,FAQ,2025-12-22,20.0,1120.0,30.0,23,False,False,False,False,True
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Onion,Onion,FAQ,2025-12-23,30.0,1140.0,50.0,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Nasik,Grade A,2025-12-26,42.0,42.0,42.0,23,False,False,False,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Non-FAQ,2025-12-26,35.8,35.8,35.8,23,False,False,False,False,True
+Assam,Hojai,Gandhimaidan APMC,Onion,Onion,FAQ,2025-12-28,1800.0,2500.0,2200.0,23,True,False,False,False,False
+Haryana,Fatehabad,Tohana (New Veg Market) APMC,Onion,Onion,FAQ,2025-12-28,2000.0,2200.0,2100.0,23,True,False,False,False,False
+Assam,Sibsagar,Sonari APMC,Onion,Onion,FAQ,2025-12-28,3100.0,3200.0,3150.0,23,True,False,False,False,False
+Assam,Kamrup,Pamohi (Garchuk) APMC,Onion,Local,FAQ,2025-12-28,3000.0,3500.0,3200.0,23,True,False,False,False,False
+Kerala,Kollam,Anchal APMC,Onion,Big,Local,2025-12-28,2700.0,2700.0,2700.0,23,True,False,False,False,False
+Haryana,Panipat,Madlauda APMC,Onion,Onion,FAQ,2025-12-28,2500.0,2500.0,2500.0,23,True,False,False,False,False
+Haryana,Sonipat,Sonepat (Kharkhoda) APMC,Onion,Other,FAQ,2025-12-28,1500.0,1800.0,1650.0,23,True,False,False,False,False
+Kerala,Ernakulam,Piravam APMC,Onion,Onion,Local,2025-12-28,2600.0,3500.0,3000.0,23,True,False,False,False,False
+Kerala,Idukki,Kattappana APMC,Onion,Big,Medium,2025-12-28,2500.0,2500.0,2500.0,23,True,False,False,False,False
+Kerala,Idukki,Kattappana APMC,Onion,Small,Medium,2025-12-28,5500.0,5500.0,5500.0,23,True,False,False,False,False
+Kerala,Kannur,Kannur APMC,Onion,Onion,Grade A,2025-12-28,2900.0,3100.0,3000.0,23,True,False,False,False,False
+Kerala,Alappuzha,Aroor APMC,Onion,Small,FAQ,2025-12-28,7000.0,7200.0,7100.0,23,True,False,False,False,False
+Punjab,Patiala,Rajpura APMC,Onion,Local,Grade B,2025-12-28,1000.0,1350.0,1150.0,23,True,False,False,False,False
+Tamil Nadu,Coimbatore,Kurichi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3200.0,3600.0,3400.0,23,True,False,False,False,False
+Maharashtra,Nagpur,Ramtek APMC,Onion,Other,Local,2025-12-28,1100.0,1500.0,1300.0,23,True,False,False,False,False
+Maharashtra,Pune,Pune (Pimpri) APMC,Onion,Local,Local,2025-12-28,700.0,1700.0,1200.0,23,True,False,False,False,False
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,Onion,Non-FAQ,2025-12-28,1381.0,1481.0,1481.0,23,True,False,False,False,False
+Tamil Nadu,Virudhunagar,Srivilliputhur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3500.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Virudhunagar,Thalavaipuram (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3200.0,4000.0,3600.0,23,True,False,False,False,False
+Madhya Pradesh,Dhar,Rajgarh APMC,Onion,Onion,Non-FAQ,2025-12-28,300.0,800.0,800.0,23,True,False,False,False,False
+Tamil Nadu,Villupuram,Ulundurpettai APMC,Onion,Bellary,Local,2025-12-28,4000.0,4000.0,4000.0,23,True,False,False,False,False
+Kerala,Kollam,Kottarakkara APMC,Onion,Other,Local,2025-12-28,3000.0,3500.0,3200.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Anna nagar (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4400.0,4200.0,23,True,False,False,False,False
+Tamil Nadu,Erode,Perundurai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3500.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Dindigul,Palani (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,4000.0,3500.0,23,True,False,False,False,False
+Tamil Nadu,Dindigul,Dindigul (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4800.0,4400.0,23,True,False,False,False,False
+Tamil Nadu,Kancheepuram,Kundrathur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,4000.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Karur,Karur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Kallakuruchi,Kallakurichi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4000.0,4000.0,23,True,False,False,False,False
+Tamil Nadu,Dharmapuri,Pennagaram (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3300.0,3500.0,3400.0,23,True,False,False,False,False
+Tamil Nadu,Cuddalore,Panruti (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,3500.0,3000.0,23,True,False,False,False,False
+Tamil Nadu,Namakkal,Mohanur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Namakkal,Paramathivelur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Nagercoil (Kannyiakumari),Myladi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4300.0,4500.0,4400.0,23,True,False,False,False,False
+Tamil Nadu,Pudukkottai,Karambakkudi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Pudukkottai,Aranthangi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3500.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Pudukkottai,Viralimalai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4500.0,4250.0,23,True,False,False,False,False
+Tamil Nadu,Namakkal,Rasipuram (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Pudukkottai,Alangudi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Krishnagiri,Krishnagiri (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3500.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Krishnagiri,Avallapalli (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Palanganatham (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4200.0,3850.0,23,True,False,False,False,False
+Tamil Nadu,Nagapattinam,Mayiladuthurai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,3000.0,2750.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Usilampatti (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4200.0,3850.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Thirumangalam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4200.0,3850.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Anaiyur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4200.0,3850.0,23,True,False,False,False,False
+Tamil Nadu,Madurai,Chokkikulam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4200.0,3850.0,23,True,False,False,False,False
+Tripura,North Tripura,Panisagar APMC,Onion,Medium,Medium,2025-12-28,2100.0,2500.0,2300.0,23,True,False,False,False,False
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Onion,Bellary,Local,2025-12-28,4200.0,4500.0,4350.0,23,True,False,False,False,False
+Tamil Nadu,Tenkasi,Tenkasi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,4000.0,3500.0,23,True,False,False,False,False
+Tamil Nadu,Salem,Thathakapatti (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4400.0,4200.0,23,True,False,False,False,False
+Tamil Nadu,Theni,Andipatti (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Thanjavur,Pattukottai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3800.0,3400.0,23,True,False,False,False,False
+Tamil Nadu,Thanjavur,Thanjavur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4000.0,4000.0,23,True,False,False,False,False
+Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4600.0,4300.0,23,True,False,False,False,False
+Tamil Nadu,Ramanathapuram,Ramanathapuram (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4400.0,4200.0,23,True,False,False,False,False
+Tamil Nadu,Salem,Sooramangalam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4600.0,4300.0,23,True,False,False,False,False
+Tamil Nadu,Salem,Elampillai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4600.0,4300.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvannamalai,Arani (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,3000.0,2750.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvannamalai,Cheyyar (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,3000.0,2750.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvannamalai,Chengam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3600.0,3300.0,23,True,False,False,False,False
+Tamil Nadu,Thirupur,Kangayam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3200.0,3100.0,23,True,False,False,False,False
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2000.0,2500.0,2250.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvannamalai,Polur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2500.0,3000.0,2750.0,23,True,False,False,False,False
+Tamil Nadu,Thirupathur,Vaniyampadi (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3000.0,3000.0,23,True,False,False,False,False
+Tamil Nadu,Theni,Theni (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,4000.0,3750.0,23,True,False,False,False,False
+Tamil Nadu,Theni,Devaram (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4000.0,4000.0,23,True,False,False,False,False
+Tamil Nadu,Thirupathur,Natrampalli (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3500.0,3250.0,23,True,False,False,False,False
+Tamil Nadu,Thirunelveli,Melapalayam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3200.0,3700.0,3450.0,23,True,False,False,False,False
+Tripura,North Tripura,Dasda APMC,Onion,Onion,FAQ,2025-12-28,2700.0,2900.0,2800.0,23,True,False,False,False,False
+Uttar Pradesh,Hamirpur,Muskara APMC,Onion,Red,FAQ,2025-12-28,1150.0,1350.0,1250.0,23,True,False,False,False,False
+Tamil Nadu,Theni,Kambam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3200.0,3500.0,3350.0,23,True,False,False,False,False
+Tamil Nadu,Tuticorin,Tuticorin (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4500.0,4250.0,23,True,False,False,False,False
+Tamil Nadu,Vellore,Gudiyatham (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3000.0,3000.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvellore,Ambattur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3000.0,3000.0,3000.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvellore,Paruthipattu (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3500.0,3500.0,3500.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvellore,Naravarikuppam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,4000.0,4000.0,4000.0,23,True,False,False,False,False
+Tamil Nadu,Vellore,Kahithapattarai (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,2800.0,2800.0,2800.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvarur,Needamangalam (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3400.0,3400.0,3400.0,23,True,False,False,False,False
+Uttar Pradesh,Sambhal,Sambhal APMC,Onion,Onion,FAQ,2025-12-28,1200.0,1520.0,1400.0,23,True,False,False,False,False
+Tamil Nadu,Thiruvarur,Tiruvarur (Uzhavar Sandhai ) APMC,Onion,Bellary,Local,2025-12-28,3600.0,3600.0,3600.0,23,True,False,False,False,False
+Uttar Pradesh,Kaushambi,Manjhanpur APMC,Onion,Red,FAQ,2025-12-28,1180.0,1370.0,1275.0,23,True,False,False,False,False
+West Bengal,Birbhum,Birbhum APMC,Onion,Other,FAQ,2025-12-28,2100.0,2300.0,2200.0,23,True,False,False,False,False
+Uttar Pradesh,Kanpur Dehat,Pukharayan APMC,Onion,Red,FAQ,2025-12-28,1450.0,1475.0,1460.0,23,True,False,False,False,False
+Uttar Pradesh,Barabanki,Safdarganj APMC,Onion,Red,FAQ,2025-12-28,1220.0,1220.0,1220.0,23,True,False,False,False,False
+Uttar Pradesh,Mainpuri,Ghiraur APMC,Onion,Red,FAQ,2025-12-28,1520.0,1520.0,1520.0,23,True,False,False,False,False
+Uttar Pradesh,Ghazipur,Gazipur APMC,Onion,Red,Grade C,2025-12-28,1350.0,1500.0,1430.0,23,True,False,False,False,False
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Onion,Onion,FAQ,2025-12-28,1400.0,1600.0,1500.0,23,True,False,False,False,False
+Punjab,Sangrur,Lehra Gaga APMC,Onion,Other,Grade A,2025-12-29,25000.0,25000.0,25000.0,23,False,False,False,True,False
+Punjab,Patiala,Samana APMC,Onion,Medium,Grade A,2026-01-01,40.0,40.0,40.0,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Medium,Local,2026-01-05,40.0,40.0,40.0,23,False,False,False,False,True
+Uttar Pradesh,Siddharth Nagar,Bansi APMC,Onion,Red,FAQ,2026-01-05,16.0,16.0,16.0,23,False,False,False,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Local,2026-01-07,15.0,15.0,15.0,23,False,False,False,False,True
+Punjab,Patiala,Samana APMC,Onion,Medium,Grade A,2026-01-09,40.0,44.0,42.0,23,False,False,False,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Local,2026-01-10,20.6,20.6,20.6,23,False,False,False,False,True
+Uttar Pradesh,Siddharth Nagar,Bansi APMC,Onion,Red,Medium,2026-01-12,22.5,22.5,22.5,23,False,False,False,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Local,2026-01-12,12.0,12.0,12.0,23,False,False,False,False,True
+Punjab,Sangrur,Lehra Gaga APMC,Onion,Other,Grade A,2026-01-13,22000.0,22000.0,22000.0,23,False,False,False,True,False
+Punjab,Patiala,Samana APMC,Onion,Medium,Grade A,2026-01-14,40.0,44.0,42.86,23,False,False,False,False,True
+Uttar Pradesh,Siddharth Nagar,Bansi APMC,Onion,Red,Medium,2026-01-14,22.5,22.5,22.5,23,False,False,False,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Local,2026-01-15,10.5,10.5,10.5,23,False,False,False,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,FAQ,2026-03-01,50.0,150.0,80.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,FAQ,2026-03-15,40.0,80.0,55.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,FAQ,2026-03-23,25.0,50.0,35.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania (Jiwan nagar) APMC,Onion,Other,FAQ,2026-03-27,50.0,120.0,70.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania (Jiwan nagar) APMC,Onion,Other,FAQ,2026-03-30,40.0,100.0,70.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,FAQ,2026-04-01,20.0,50.0,30.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,FAQ,2026-04-05,15.0,32.0,20.0,23,False,False,False,False,True
+Haryana,Sirsa,Rania (Jiwan nagar) APMC,Onion,Other,FAQ,2026-04-12,30.0,60.0,40.0,23,False,False,False,False,True

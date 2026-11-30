@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/processed/agricultural_prices_cleaned_v2.csv
+data/processed/agricultural_prices_combined.csv
+data/processed/agricultural_prices_combined_v2.csv
+data/raw/agricultural_prices_2025.csv
+models/onion_multi_market_v1/random_forest.joblib
