@@ -1,0 +1,479 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dataset Management | Traffic Accident Analysis</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/london_theme.css') }}">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        header {
+            background: #173b6c;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: white;
+            margin: 0;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 1450px;
+            margin: 25px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            overflow-x: auto;
+        }
+
+        h2, h3, h4 {
+            color: #173b6c;
+        }
+
+        .section-description {
+            color: #64748b;
+            margin-bottom: 18px;
+        }
+
+        button, .btn-upload {
+            padding: 11px 18px;
+            background: #15966a;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        button:hover, .btn-upload:hover {
+            background: #107b57;
+            color: white;
+        }
+
+        input {
+            padding: 10px;
+            margin: 12px 0;
+            max-width: 100%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        th {
+            background: #173b6c;
+            color: white;
+            white-space: nowrap;
+        }
+
+        tr:nth-child(even) {
+            background: #f5f7fa;
+        }
+
+        a {
+            color: #15966a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .message {
+            background: #e7f7ee;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .error {
+            color: #b00020;
+        }
+
+        .back {
+            display: inline-block;
+            margin: 5px 0 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: #f0f4f8;
+            padding: 18px;
+            border-radius: 8px;
+            border-left: 4px solid #15966a;
+        }
+
+        .stat-box span {
+            display: block;
+            color: #64748b;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .stat-box strong {
+            display: block;
+            color: #173b6c;
+            font-size: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        .source-label {
+            background: #e8eef8;
+            color: #173b6c;
+            padding: 5px 9px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        .action-links {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .preview-table {
+            overflow-x: auto;
+            max-width: 100%;
+        }
+
+        .preview-table table {
+            min-width: 700px;
+        }
+
+        .missing-table td:last-child {
+            font-weight: bold;
+        }
+
+        .no-data {
+            color: #64748b;
+            padding: 15px 0;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 12px; }
+            .card { padding: 16px; }
+            header h2 { font-size: 19px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Traffic Accident Analysis - Dataset Management</h2>
+    <a href="{{ url_for('logout') }}">Logout</a>
+</header>
+
+{% include 'admin/_navigation.html' %}
+
+<div class="container">
+
+    <a class="back" href="{{ url_for('admin_dashboard') }}">
+        &larr; Back to Admin Dashboard
+    </a>
+
+    <!-- UPLOAD DATASET -->
+
+    <div class="card">
+        <h2>Upload Dataset</h2>
+
+        <p class="section-description">
+            Upload a validated CSV dataset for administrative management.
+        </p>
+
+        <form method="POST"
+              enctype="multipart/form-data"
+              action="{{ url_for('admin_datasets') }}">
+
+            <input type="file"
+                   name="dataset"
+                   accept=".csv"
+                   required>
+
+            <button type="submit">Upload Dataset</button>
+        </form>
+
+        <small class="text-muted">
+            CSV files only. Maximum upload size: 100 MB.
+        </small>
+    </div>
+
+    <!-- AVAILABLE DATASETS -->
+
+    <div class="card">
+
+        <h2>Available Datasets</h2>
+
+        <p class="section-description">
+            Browse processed notebook datasets, Power BI exports,
+            and uploaded datasets.
+        </p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for category, message in messages %}
+                <div class="message">{{ message }}</div>
+            {% endfor %}
+        {% endwith %}
+
+        {% if datasets %}
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dataset Name</th>
+                        <th>Source</th>
+                        <th>File Size</th>
+                        <th>Last Modified</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for dataset in datasets %}
+                    <tr>
+                        <td>{{ dataset.name }}</td>
+
+                        <td>
+                            <span class="source-label">
+                                {{ dataset.source }}
+                            </span>
+                        </td>
+
+                        <td>{{ dataset.size }}</td>
+
+                        <td>{{ dataset.modified }}</td>
+
+                        <td>
+                            <div class="action-links">
+
+                                <a href="{{ url_for(
+                                    'admin_datasets',
+                                    file=dataset.name,
+                                    source=dataset.source
+                                ) }}">
+                                    Preview
+                                </a>
+
+                                <a href="{{ dataset.download_url }}">
+                                    Download
+                                </a>
+
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% else %}
+
+            <p class="no-data">No CSV datasets found.</p>
+
+        {% endif %}
+
+    </div>
+
+    <!-- SELECTED DATASET INFORMATION -->
+
+    {% if dataset_info %}
+
+    <div class="card">
+
+        <h2>Dataset Information</h2>
+
+        <p class="section-description">
+            Detailed information about the selected dataset.
+        </p>
+
+        <div class="stats-grid">
+
+            <div class="stat-box">
+                <span>Dataset Name</span>
+                <strong>{{ dataset_info.name }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Dataset Source</span>
+                <strong>{{ dataset_info.source }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>File Size</span>
+                <strong>{{ dataset_info.size }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Total Records</span>
+                <strong>{{ "{:,}".format(dataset_info.rows) }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Total Columns</span>
+                <strong>{{ dataset_info.columns }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Date Range</span>
+                <strong>{{ dataset_info.date_range }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Year Range</span>
+                <strong>{{ dataset_info.year_range }}</strong>
+            </div>
+
+            <div class="stat-box">
+                <span>Last Modified</span>
+                <strong>{{ dataset_info.modified }}</strong>
+            </div>
+
+        </div>
+
+        <div class="mt-3">
+            <a href="{{ url_for(
+                'download_dataset',
+                source=dataset_info.source,
+                filename=dataset_info.name
+            ) }}" class="btn-upload">
+                Download Selected Dataset
+            </a>
+        </div>
+
+    </div>
+
+    <!-- MISSING VALUE SUMMARY -->
+
+    <div class="card">
+
+        <h2>Missing-Value Summary</h2>
+
+        <p class="section-description">
+            Missing records and their percentage for each dataset column.
+        </p>
+
+        {% if missing_values %}
+
+        <div class="table-responsive">
+            <table class="missing-table">
+
+                <thead>
+                    <tr>
+                        <th>Column Name</th>
+                        <th>Missing Values</th>
+                        <th>Missing Percentage</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in missing_values %}
+                    <tr>
+                        <td>{{ item.column }}</td>
+                        <td>{{ "{:,}".format(item.count) }}</td>
+                        <td>{{ "%.2f"|format(item.percentage) }}%</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+
+            </table>
+        </div>
+
+        {% else %}
+
+            <p class="no-data">Missing-value information is unavailable.</p>
+
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+    <!-- DATASET PREVIEW -->
+
+    {% if preview_html %}
+
+    <div class="card">
+
+        <h2>Dataset Preview</h2>
+
+        <p class="section-description">
+            Displaying the first 10 records of the selected dataset.
+        </p>
+
+        <div class="preview-table">
+            {{ preview_html }}
+        </div>
+
+    </div>
+
+    {% endif %}
+
+    <!-- PREVIEW ERROR -->
+
+    {% if preview_error %}
+
+    <div class="card">
+
+        <h3 class="error">Dataset Processing Error</h3>
+
+        <p>{{ preview_error }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>

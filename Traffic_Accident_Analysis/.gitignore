@@ -1,0 +1,91 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/*
+
+# Backups
+backup_*/
+app_backup_*.py
+app_before_*.py
+
+# Large database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Generated exports and reports
+exports/
+# Keep required hotspot assets; exclude other generated reports
+!reports/
+reports/*
+!reports/hotspots/
+reports/hotspots/*
+!reports/hotspots/accident_hotspots.csv
+!reports/hotspots/accident_hotspot_map.html
+!reports/hotspots/hotspot_summary.csv
+
+# Uploaded files
+uploads/*
+
+# Temporary files
+test_activity_log.csv
+next_step_inspection.txt
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary notebooks
+Untitled.ipynb
+
+# Backup source and template files
+*_backup*.py
+*_backup*.html
+*_backup*.css
+*_before_*.py
+*_before_*.html
+*_before_*.css
+*backup_*.html
+*backup_*.css
+
+# Notebook temporary files
+~$*.ipynb
+
+# Temporary notebooks
+Untitled.ipynb
+
+# Backup folders
+backup_*/
+backup*/
+
+# Backup source and template files
+*_backup*.py
+*_backup*.html
+*_backup*.css
+*_before_*.py
+*_before_*.html
+*_before_*.css
+*backup_*.html
+*backup_*.css
+
+# Temporary audit files
+audit_database.py

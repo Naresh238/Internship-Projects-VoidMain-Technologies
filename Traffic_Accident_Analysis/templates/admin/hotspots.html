@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accident Hotspot Analysis</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        .map-heading {
+            padding: 20px 25px;
+            color: #173b6c;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: calc(100vh - 115px);
+            min-height: 500px;
+            border: none;
+            display: block;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+    {% if session.get('role') == 'admin' %}
+        {% include 'admin/_navigation.html' %}
+    {% endif %}
+
+    <div class="map-heading">
+        <h2>Accident Hotspot Analysis</h2>
+        <p>Explore accident locations and hotspot clusters on the interactive map.</p>
+    </div>
+
+    <iframe
+        class="map-frame"
+        src="{{ url_for('hotspot_map_file') }}"
+        title="Interactive Accident Hotspot Map">
+    </iframe>
+
+</body>
+</html>
