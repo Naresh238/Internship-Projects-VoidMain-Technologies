@@ -1,0 +1,9 @@
+S_No,Future_Enhancement
+1,Integrate a live weather API for current observations.
+2,Retrain forecasting models with regularly updated datasets.
+3,Explore LSTM and other deep learning architectures.
+4,Add confidence intervals to temperature forecasts.
+5,Deploy the Flask application on a cloud platform.
+6,Create interactive Tableau dashboards.
+7,"Add humidity, wind speed, and atmospheric pressure features."
+8,Develop automated model monitoring and retraining.

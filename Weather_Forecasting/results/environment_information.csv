@@ -1,0 +1,9 @@
+Component,Version
+Python_Version,"3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]"
+Operating_System,Windows-11-10.0.26300-SP0
+Pandas,3.1.1
+NumPy,2.5.5
+Matplotlib,3.11.2
+Scikit_Learn,1.9.1
+XGBoost,3.4.1
+Joblib,1.6.0

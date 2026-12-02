@@ -1,0 +1,6 @@
+City,MAE,RMSE,Prediction_Records
+Bengaluru,0.781,1.014,7623
+Chennai,0.807,1.052,7623
+Delhi,1.692,2.201,7623
+Hyderabad,1.013,1.334,7623
+Mumbai,0.909,1.204,7623

@@ -1,0 +1,12 @@
+Deliverable,Available,Path
+Cleaned Weather Dataset,True,C:\Users\n\Weather_Forecasting_Project\data\processed\weather_cleaned.csv
+Seven-Day Forecast,True,C:\Users\n\Weather_Forecasting_Project\results\corrected_seven_day_weather_forecast.csv
+Test Predictions,True,C:\Users\n\Weather_Forecasting_Project\results\corrected_test_predictions.csv
+Model Performance,True,C:\Users\n\Weather_Forecasting_Project\results\corrected_final_test_metrics.csv
+Flask Application,True,C:\Users\n\Weather_Forecasting_Project\flask_app\app.py
+Flask HTML Template,True,C:\Users\n\Weather_Forecasting_Project\flask_app\templates\index.html
+Flask CSS,True,C:\Users\n\Weather_Forecasting_Project\flask_app\static\css\style.css
+Tableau Forecast Dataset,True,C:\Users\n\Weather_Forecasting_Project\tableau\weather_forecast_dashboard_complete.csv
+Tableau City Summary,True,C:\Users\n\Weather_Forecasting_Project\tableau\tableau_city_summary.csv
+Tableau Horizon Summary,True,C:\Users\n\Weather_Forecasting_Project\tableau\tableau_horizon_summary.csv
+Tableau Dashboard Plan,True,C:\Users\n\Weather_Forecasting_Project\tableau\tableau_dashboard_plan.csv

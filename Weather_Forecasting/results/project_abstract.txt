@@ -1,0 +1,24 @@
+
+WEATHER DATA ANALYSIS AND TEMPERATURE FORECASTING USING MACHINE LEARNING
+
+This project analyzes historical weather data for Bengaluru, Chennai,
+Hyderabad, Mumbai and Delhi using Python and Machine Learning.
+
+The dataset is obtained from Open-Meteo and contains historical daily
+temperature and rainfall observations.
+
+Data preprocessing, exploratory data analysis, feature engineering,
+chronological data splitting and machine learning model development
+are performed.
+
+Linear Regression, Random Forest and XGBoost are evaluated using
+MAE, RMSE and R2 metrics.
+
+The selected models generate seven-day temperature forecasts for
+the five cities.
+
+The project demonstrates an end-to-end machine learning workflow,
+including data preparation, model evaluation, forecasting,
+visualization and model storage.
+
+Dataset source: Open-Meteo.

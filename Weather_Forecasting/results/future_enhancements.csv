@@ -1,0 +1,9 @@
+S_No,Future_Enhancement
+1,Integrate live weather information through a weather API.
+2,"Include humidity, wind speed and atmospheric pressure."
+3,Experiment with LSTM and other deep learning models.
+4,Develop an interactive Streamlit forecasting application.
+5,Deploy the forecasting application using Flask or FastAPI.
+6,Create interactive Tableau dashboards.
+7,Automate model retraining with new weather observations.
+8,Monitor model performance over time.

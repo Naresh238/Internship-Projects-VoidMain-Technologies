@@ -1,0 +1,38 @@
+
+PROJECT METHODOLOGY
+
+1. DATA COLLECTION
+Historical weather data was collected from Open-Meteo for five Indian cities.
+
+2. DATA PREPROCESSING
+Dates and numerical columns were converted into appropriate data types.
+Missing values, invalid temperature relationships, negative rainfall,
+and duplicate city-date records were checked and handled.
+
+3. EXPLORATORY DATA ANALYSIS
+Temperature trends, rainfall patterns, seasonal variations,
+city-wise differences, and correlations were analyzed.
+
+4. FEATURE ENGINEERING
+Calendar features, cyclical date features, historical temperature lags,
+rolling averages, and rainfall lag features were created.
+
+5. DATA SPLITTING
+Chronological training, validation, and testing datasets were created.
+A seven-day gap was used at the split boundaries to prevent future
+target leakage.
+
+6. MODEL DEVELOPMENT
+Linear Regression, Random Forest, and XGBoost were evaluated.
+
+7. MODEL EVALUATION
+MAE, RMSE, and R-squared were used to evaluate forecasting performance.
+
+8. FORECAST GENERATION
+Seven separate models generated one-day through seven-day predictions.
+
+9. DEPLOYMENT
+A Flask application was developed to demonstrate model predictions.
+
+10. VISUALIZATION
+Tableau-ready CSV datasets and supporting charts were generated.

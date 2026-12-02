@@ -1,0 +1,13 @@
+Step,Project_Phase,Description
+1,Data Collection,Collected historical weather data from Open-Meteo for five Indian cities.
+2,Data Understanding,"Inspected dataset structure, columns, data types and date coverage."
+3,Data Cleaning,"Handled missing values, invalid temperatures and duplicate records."
+4,Exploratory Data Analysis,"Analyzed temperature, rainfall, seasonal and yearly patterns."
+5,Feature Engineering,"Created date, lag, rolling and cyclical features."
+6,Data Splitting,"Used chronological training, validation and testing periods."
+7,Model Development,"Trained Linear Regression, Random Forest and XGBoost models."
+8,Model Evaluation,"Compared MAE, RMSE and R2 across seven forecast horizons."
+9,Model Selection,Selected models using validation RMSE.
+10,Forecasting,Generated seven-day temperature predictions for five cities.
+11,Model Saving,Saved trained models and prediction results.
+12,Documentation,"Prepared project reports, results and backup files."

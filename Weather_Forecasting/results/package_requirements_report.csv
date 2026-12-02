@@ -1,0 +1,11 @@
+Package,Version,Status
+pandas,3.1.1,Installed
+numpy,2.5.5,Installed
+matplotlib,3.11.2,Installed
+seaborn,0.13.2,Installed
+scikit-learn,1.9.1,Installed
+xgboost,3.4.1,Installed
+joblib,1.6.0,Installed
+jupyter,1.1.1,Installed
+nbformat,5.11.1,Installed
+flask,3.1.3,Installed

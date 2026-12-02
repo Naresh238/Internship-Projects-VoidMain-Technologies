@@ -1,0 +1,13 @@
+Metric,Value
+Dataset_Source,Open-Meteo
+Historical_Records,18265
+Cities,5
+Training_Records,9060
+Validation_Records,3620
+Testing_Records,5445
+Models_Trained,7
+Test_Prediction_Records,38115
+Forecast_Records,35
+Average_MAE,1.04
+Average_RMSE,1.423
+Average_R2,0.885

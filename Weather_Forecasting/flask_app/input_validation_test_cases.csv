@@ -1,0 +1,5 @@
+Test_Case,City,Expected_Result
+Valid city,Hyderabad,Accept
+Another supported city,Chennai,Accept
+Unsupported city,Unknown City,Reject
+Empty city,,Reject

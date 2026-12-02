@@ -1,0 +1,26 @@
+WEATHER FORECASTING FLASK APPLICATION
+
+LOCAL EXECUTION
+
+1. Open PowerShell.
+2. Navigate to the project folder.
+3. Activate the virtual environment.
+4. Install dependencies:
+   pip install -r flask_app/requirements.txt
+5. Navigate to flask_app:
+   cd flask_app
+6. Start the application:
+   python app.py
+7. Open:
+   http://127.0.0.1:5000
+
+HEALTH ENDPOINT:
+http://127.0.0.1:5000/health
+
+IMPORTANT:
+This is a local development deployment.
+The current saved input data is historical and produces
+a January 1-7, 2025 forecast demonstration.
+
+For public deployment, configure a production WSGI server,
+environment-specific settings, and hosting infrastructure.

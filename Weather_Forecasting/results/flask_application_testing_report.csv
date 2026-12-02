@@ -1,0 +1,6 @@
+Test,Status
+Flask server response,Passed
+Five city forecast requests,Completed
+Invalid city validation,Completed
+Seven model loading,Passed
+HTML template availability,Passed

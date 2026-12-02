@@ -1,0 +1,6 @@
+Worksheet,Title,Chart_Type,Dimensions,Measures
+Sheet 1,Actual vs Predicted Temperature,Line Chart,Forecast_Date,"Actual_Temperature, Predicted_Temperature"
+Sheet 2,City-wise Forecast Error,Bar Chart,City,Absolute_Error
+Sheet 3,Forecast Horizon Accuracy,Line Chart,Forecast_Day,MAE
+Sheet 4,Temperature Error Distribution,Histogram,Prediction_Error,Count
+Sheet 5,City Forecast Comparison,Heatmap,"City, Forecast_Day",Absolute_Error

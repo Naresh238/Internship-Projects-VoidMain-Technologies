@@ -1,0 +1,27 @@
+
+WEATHER DATA ANALYSIS AND TEMPERATURE FORECASTING
+FINAL NOTEBOOK SUBMISSION REPORT
+
+Dataset source: Open-Meteo
+Historical period: 2015-01-01 to 2024-12-31
+Number of cities: 5
+Historical records: 18265
+
+Training records: 9060
+Validation records: 3620
+Testing records: 5445
+
+Machine learning models: Linear Regression, Random Forest, XGBoost
+Final forecast models: 7
+Forecast horizons: 7 days
+Forecast records: 35
+
+Average test MAE: 1.040 °C
+Average test RMSE: 1.423 °C
+Average test R2: 0.885
+
+Completed checklist stages: 12
+Total checklist stages: 12
+
+Note: The forecast is a historical demonstration for January 2025,
+not a live weather forecast.

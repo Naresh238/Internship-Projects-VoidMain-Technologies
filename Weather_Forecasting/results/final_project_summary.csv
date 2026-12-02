@@ -1,0 +1,10 @@
+Project_Component,Value
+Dataset_Source,Open-Meteo
+Number_of_Cities,5
+Historical_Records,18265
+Training_Records,9060
+Validation_Records,3620
+Testing_Records,5445
+Forecast_Records,35
+Forecast_Days,7
+Saved_Models,7

@@ -1,0 +1,14 @@
+Item,Details
+Project,Weather Data Analysis and Temperature Forecasting
+Dataset_Source,Open-Meteo
+Cities,"Bengaluru, Chennai, Delhi, Hyderabad, Mumbai"
+Historical_Records,18265
+Forecast_Days,7
+Forecast_Records,35
+Models_Trained,7
+Average_MAE,1.04
+Average_RMSE,1.423
+Average_R2,0.885
+Archive_Valid,True
+Submission_Files_Available,7
+Submission_Files_Required,9

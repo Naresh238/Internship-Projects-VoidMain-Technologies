@@ -1,0 +1,38 @@
+﻿
+WEATHER FORECASTING SYSTEM - DEPLOYMENT GUIDE
+
+1. Open PowerShell.
+2. Navigate to the project folder.
+3. Activate the project virtual environment.
+4. Navigate to flask_app.
+5. Install the required packages.
+6. Start the Flask application.
+7. Open the browser.
+8. Visit http://127.0.0.1:5000.
+
+COMMANDS:
+
+cd C:\Users\n\Weather_Forecasting_Project
+.\.venv\Scripts\Activate.ps1
+cd flask_app
+pip install -r requirements.txt
+waitress-serve --listen=127.0.0.1:5000 app:app
+
+APPLICATION FEATURES:
+
+- Five Indian cities
+- Seven-day temperature forecasting
+- Machine-learning model integration
+- City selection
+- Forecast table
+- Input validation
+- Error handling
+
+DATA SOURCE:
+Open-Meteo historical weather data.
+
+HISTORICAL DATA PERIOD:
+2015-01-01 to 2024-12-31.
+
+
+

@@ -1,0 +1,12 @@
+Project_Detail,Value
+Project_Title,Weather Data Analysis and Temperature Forecasting Using Machine Learning
+Data_Source,Open-Meteo
+Historical_Records,18265
+Cities,"Bengaluru, Chennai, Delhi, Hyderabad, Mumbai"
+Historical_Start,2015-01-01
+Historical_End,2024-12-31
+Algorithms,"Linear Regression, Random Forest, XGBoost"
+Forecast_Horizons,7
+Forecast_Records,35
+Deployment,Flask
+Visualization_Preparation,Tableau-ready CSV files

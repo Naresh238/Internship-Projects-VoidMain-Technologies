@@ -1,0 +1,28 @@
+
+WEATHER DATA ANALYSIS AND TEMPERATURE FORECASTING
+
+FINAL SUBMISSION INSTRUCTIONS
+
+1. Save the Jupyter Notebook using Ctrl + S.
+2. Restart the notebook kernel.
+3. Run all notebook cells from beginning to end.
+4. Check that no cell produces an error.
+5. Verify that all seven trained model files are available.
+6. Verify the final model evaluation results.
+7. Check the seven-day forecast output.
+8. Review all generated visualizations.
+9. Keep the project backup ZIP file.
+10. Export the notebook to HTML or PDF.
+
+DATA SOURCE
+Open-Meteo historical weather data.
+
+CITIES
+Bengaluru, Chennai, Hyderabad, Mumbai and Delhi.
+
+FORECASTING
+Seven-day temperature forecasting using machine learning.
+
+IMPORTANT
+The generated forecasts are based on historical data and
+are not live operational weather predictions.

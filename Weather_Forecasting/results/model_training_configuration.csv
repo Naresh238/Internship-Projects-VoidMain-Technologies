@@ -1,0 +1,13 @@
+Parameter,Value
+Random_State,42
+Random_Forest_Estimators,150
+Random_Forest_Max_Depth,15
+Random_Forest_Min_Samples_Split,5
+XGBoost_Estimators,150
+XGBoost_Max_Depth,5
+XGBoost_Learning_Rate,0.05
+XGBoost_Subsample,0.8
+XGBoost_Column_Sample,0.8
+Forecast_Horizons,7
+Target_Variable,temperature_mean
+Validation_Selection_Metric,RMSE

@@ -1,0 +1,8 @@
+Metric,Value
+Dataset_Records,18265
+Number_Of_Cities,5
+Number_Of_Models,7
+Forecast_Records,35
+Expected_Forecast_Records,35
+All_Seven_Models_Saved,True
+Forecast_Output_Valid,True

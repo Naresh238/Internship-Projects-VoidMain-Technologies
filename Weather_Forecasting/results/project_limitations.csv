@@ -1,0 +1,8 @@
+S_No,Limitation
+1,Historical dataset covers January 2015 to December 2024.
+2,The dataset contains five selected Indian cities.
+3,The data source is Open-Meteo and is not an IMD dataset.
+4,Forecast accuracy depends on historical weather patterns.
+5,Extreme weather events may not be predicted accurately.
+6,Forecasts are generated from historical observations and are not live weather forecasts.
+7,Additional weather variables may improve future model performance.

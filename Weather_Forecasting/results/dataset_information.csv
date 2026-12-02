@@ -1,0 +1,11 @@
+Information,Value
+Dataset_Source,Open-Meteo
+Dataset_Name,Historical Weather Dataset
+Start_Date,2015-01-01
+End_Date,2024-12-31
+Total_Records,18265
+Total_Columns,13
+Number_of_Cities,5
+Cities,"Bengaluru, Chennai, Delhi, Hyderabad, Mumbai"
+Target_Variable,temperature_mean
+Forecast_Days,7

@@ -1,0 +1,13 @@
+Project_Component,Details
+Project_Name,Weather Data Analysis and Temperature Forecasting
+Dataset_Source,Open-Meteo
+Number_of_Cities,5
+Historical_Records,18265
+Historical_Start_Date,2015-01-01
+Historical_End_Date,2024-12-31
+Forecast_Horizons,7
+Forecast_Records,35
+Trained_Models,7
+Flask_Application,True
+Tableau_Datasets,15
+Tableau_Charts,7

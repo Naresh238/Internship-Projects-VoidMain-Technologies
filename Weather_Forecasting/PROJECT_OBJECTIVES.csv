@@ -1,0 +1,11 @@
+S_No,Project_Objective
+1,Collect historical weather data for five Indian cities.
+2,Clean and preprocess weather observations.
+3,Analyze temperature and rainfall patterns.
+4,Perform feature engineering using historical weather data.
+5,Develop machine learning forecasting models.
+6,"Compare Linear Regression, Random Forest, and XGBoost."
+7,Generate seven-day temperature predictions.
+8,"Evaluate models using MAE, RMSE, and R-squared."
+9,Develop a Flask-based forecasting demonstration.
+10,Prepare interactive visualization datasets for Tableau.

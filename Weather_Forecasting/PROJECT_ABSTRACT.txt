@@ -1,0 +1,31 @@
+
+WEATHER DATA ANALYSIS AND TEMPERATURE FORECASTING USING MACHINE LEARNING
+
+ABSTRACT
+
+This project focuses on analyzing historical weather data and predicting
+daily mean temperatures for five Indian cities: Bengaluru, Chennai,
+Hyderabad, Delhi, and Mumbai.
+
+The historical weather dataset was collected from Open-Meteo and covers
+January 2015 to December 2024.
+
+The project includes data collection, data cleaning, exploratory data
+analysis, feature engineering, model development, model evaluation,
+and seven-day temperature forecasting.
+
+Machine learning algorithms include Linear Regression, Random Forest,
+and XGBoost.
+
+The forecasting system uses historical temperature, lag features,
+rolling averages, rainfall history, and calendar-based features.
+
+Seven separate forecasting models were developed for predicting
+temperature one to seven days ahead.
+
+A Flask application was developed to demonstrate the saved forecasting
+models. Tableau-ready datasets and visualizations were also prepared.
+
+The generated forecast is a historical demonstration for January 1
+to January 7, 2025, based on historical observations ending
+December 31, 2024.

@@ -1,0 +1,52 @@
+{
+    "project_name": "Weather Data Analysis and Temperature Forecasting",
+    "model_type": "Machine Learning Regression",
+    "dataset_source": "Open-Meteo",
+    "input_features": [
+        "City",
+        "Year",
+        "Month",
+        "Day",
+        "DayOfYear",
+        "DayOfWeek",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "Temp_Lag_1",
+        "Temp_Lag_2",
+        "Temp_Lag_3",
+        "Temp_Lag_7",
+        "Temp_Rolling_3",
+        "Temp_Rolling_7",
+        "Rainfall_Lag_1",
+        "Rainfall_Lag_7"
+    ],
+    "target_columns": [
+        "Target_Day_1",
+        "Target_Day_2",
+        "Target_Day_3",
+        "Target_Day_4",
+        "Target_Day_5",
+        "Target_Day_6",
+        "Target_Day_7"
+    ],
+    "forecast_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "cities": [
+        "Bengaluru",
+        "Chennai",
+        "Delhi",
+        "Hyderabad",
+        "Mumbai"
+    ],
+    "model_directory": "C:\\Users\\n\\Weather_Forecasting_Project\\models",
+    "preprocessing": "Saved within the trained model pipeline"
+}

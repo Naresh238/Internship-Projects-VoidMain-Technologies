@@ -1,0 +1,6 @@
+City,Average_Actual_Temperature,Average_Predicted_Temperature,Average_Absolute_Error,Maximum_Absolute_Error,Prediction_Records
+Bengaluru,23.413,23.384,0.781,4.849,7623
+Chennai,28.073,27.938,0.807,5.114,7623
+Delhi,24.627,24.455,1.692,8.304,7623
+Hyderabad,25.809,25.741,1.013,5.92,7623
+Mumbai,26.858,26.764,0.909,6.18,7623

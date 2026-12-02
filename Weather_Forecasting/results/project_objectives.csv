@@ -1,0 +1,11 @@
+S_No,Project_Objective
+1,Collect historical weather data for five Indian cities.
+2,Understand weather dataset structure and characteristics.
+3,Clean and preprocess weather observations.
+4,Analyze temperature and rainfall patterns.
+5,Identify seasonal and yearly temperature variations.
+6,Create meaningful time-based and historical features.
+7,Develop machine learning forecasting models.
+8,Compare models using standard evaluation metrics.
+9,Generate seven-day temperature forecasts.
+10,Save trained models and project results.

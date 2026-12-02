@@ -1,0 +1,39 @@
+WEATHER FORECASTING - TABLEAU DASHBOARD GUIDE
+
+DATA SOURCE
+Open-Meteo historical weather dataset.
+
+DASHBOARD 1: WEATHER FORECAST OVERVIEW
+Dataset: weather_forecast_dashboard_complete.csv
+Recommended visualizations:
+- Actual vs predicted temperature line chart
+- City filter
+- Forecast day filter
+- Forecast error KPI
+- Forecast date trend
+
+DASHBOARD 2: CITY PERFORMANCE
+Dataset: tableau_city_summary.csv
+Recommended visualizations:
+- City-wise MAE bar chart
+- City-wise RMSE bar chart
+- City comparison table
+
+DASHBOARD 3: FORECAST HORIZON ANALYSIS
+Dataset: tableau_horizon_summary.csv
+Recommended visualizations:
+- MAE by forecast day
+- RMSE by forecast day
+- Forecast horizon comparison
+
+DASHBOARD 4: CITY-HORIZON ERROR ANALYSIS
+Dataset: city_horizon_summary.csv
+Recommended visualizations:
+- City and forecast day MAE heatmap
+- City comparison
+- Forecast horizon filter
+
+IMPORTANT
+The model forecasts shown are a historical demonstration for
+January 1-7, 2025, based on historical records ending December 31, 2024.
+They are not live forecasts.

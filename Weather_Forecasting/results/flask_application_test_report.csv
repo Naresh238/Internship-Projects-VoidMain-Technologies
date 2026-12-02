@@ -1,0 +1,6 @@
+Test,Result
+Home Page,PASSED
+Forecast Submission,PASSED
+Five Supported Cities,PASSED
+Invalid City,PASSED
+Empty City,PASSED

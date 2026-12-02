@@ -1,0 +1,11 @@
+Metric,Value
+Dataset_Records,18265
+Cities,5
+Historical_Start_Date,2015-01-01
+Historical_End_Date,2024-12-31
+Models_Compared,3
+Forecast_Horizon_Days,7
+Forecast_Records,35
+Average_Test_MAE,1.036
+Average_Test_RMSE,1.418
+Average_Test_R2,0.886

@@ -1,0 +1,17 @@
+S_No,Project_Requirement,Status
+1,Dataset collection,Review
+2,Data understanding,Review
+3,Data preprocessing and cleaning,Review
+4,Exploratory data analysis,Review
+5,Data visualization,Review
+6,Feature engineering,Review
+7,Chronological train-validation-test split,Review
+8,Machine learning model development,Review
+9,Model comparison,Review
+10,"Model evaluation using MAE, RMSE and R2",Review
+11,Feature importance analysis,Review
+12,Error analysis,Review
+13,Seven-day temperature forecasting,Review
+14,Model saving and loading,Review
+15,Project documentation,Review
+16,Final results and backup,Review

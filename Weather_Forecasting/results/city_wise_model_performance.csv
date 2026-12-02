@@ -1,0 +1,6 @@
+City,MAE,RMSE,Records
+Bengaluru,0.456,0.599,365.0
+Chennai,0.485,0.664,365.0
+Delhi,0.749,0.955,365.0
+Hyderabad,0.616,0.808,365.0
+Mumbai,0.525,0.717,365.0

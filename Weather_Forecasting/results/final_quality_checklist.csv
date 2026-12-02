@@ -1,0 +1,10 @@
+Quality_Check,Passed
+Historical dataset available,True
+Five cities included,True
+No duplicate city-date records,True
+Seven final models trained,True
+Test predictions generated,True
+Seven-day forecast generated,True
+Forecast has no missing values,True
+Error analysis generated,True
+Model metrics generated,True

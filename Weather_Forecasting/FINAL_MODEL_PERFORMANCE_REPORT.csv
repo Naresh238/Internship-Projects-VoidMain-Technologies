@@ -1,0 +1,8 @@
+Forecast_Day,Selected_Model,MAE,RMSE,R2
+1,XGBoost,0.838,1.158,0.924
+2,XGBoost,0.964,1.324,0.901
+3,XGBoost,1.036,1.415,0.887
+4,XGBoost,1.078,1.473,0.877
+5,XGBoost,1.1,1.502,0.873
+6,XGBoost,1.125,1.535,0.867
+7,XGBoost,1.141,1.554,0.864

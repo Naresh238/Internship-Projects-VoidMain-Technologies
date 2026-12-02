@@ -1,0 +1,14 @@
+Parameter,Value
+Dataset_Source,Open-Meteo
+Cities,"Bengaluru, Chennai, Delhi, Hyderabad, Mumbai"
+Historical_Start_Date,2015-01-01
+Historical_End_Date,2024-12-31
+Training_Start,2015-01-08
+Training_End,2019-12-24
+Validation_Start,2020-01-01
+Validation_End,2021-12-24
+Testing_Start,2022-01-01
+Testing_End,2024-12-24
+Forecast_Horizons,7
+Random_State,42
+Models,"Linear Regression, Random Forest, XGBoost"

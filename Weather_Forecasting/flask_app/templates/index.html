@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Forecasting Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Forecasting Dashboard</h1>
+        <p class="subtitle">Seven-Day Machine Learning Temperature Forecast</p>
+
+        <form method="POST">
+            <select name="city" required>
+                <option value="">Select a city</option>
+                {% for city in cities %}
+                <option value="{{ city }}" {% if selected_city == city %}selected{% endif %}>
+                    {{ city }}
+                </option>
+                {% endfor %}
+            </select>
+            <button type="submit">Generate Forecast</button>
+        </form>
+
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if forecast %}
+        <h2>Forecast for {{ selected_city }}</h2>
+
+        <div class="summary-grid">
+            <div class="summary-card">
+                <h3>Average</h3>
+                <p>{{ summary.average }} °C</p>
+            </div>
+            <div class="summary-card">
+                <h3>Maximum</h3>
+                <p>{{ summary.maximum }} °C</p>
+            </div>
+            <div class="summary-card">
+                <h3>Minimum</h3>
+                <p>{{ summary.minimum }} °C</p>
+            </div>
+            <div class="summary-card">
+                <h3>Forecast Days</h3>
+                <p>{{ summary.days }}</p>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Forecast Date</th>
+                <th>Temperature (°C)</th>
+            </tr>
+            {% for item in forecast %}
+            <tr>
+                <td>Day {{ item.day }}</td>
+                <td>{{ item.date }}</td>
+                <td>{{ item.temperature }} °C</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        
+        <form method="POST" action="/download">
+            <input type="hidden" name="city" value="{{ selected_city }}">
+            <button type="submit">Download Forecast CSV</button>
+        </form>
+\n        <h2>Temperature Trend</h2>
+        <canvas id="temperatureChart"></canvas>
+
+        <script>
+            new Chart(document.getElementById("temperatureChart"), {
+                type: "line",
+                data: {
+                    labels: {{ chart_labels | tojson }},
+                    datasets: [{
+                        label: "Predicted Temperature (°C)",
+                        data: {{ chart_values | tojson }},
+                        borderWidth: 3,
+                        tension: 0.3
+                    }]
+                },
+                options: {
+                    responsive: true
+                }
+            });
+        </script>
+        {% endif %}
+
+        <div class="footer">
+            Historical model demonstration | Data source: Open-Meteo
+        </div>
+    </div>
+</body>
+</html>

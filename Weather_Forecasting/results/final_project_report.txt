@@ -1,0 +1,54 @@
+
+WEATHER DATA ANALYSIS AND TEMPERATURE FORECASTING USING
+MACHINE LEARNING
+
+1. PROJECT OVERVIEW
+
+This project analyzes historical weather data from five Indian cities
+and develops machine-learning models for temperature forecasting.
+
+2. DATA SOURCE
+
+Open-Meteo historical weather data.
+
+3. DATASET DETAILS
+
+Total cleaned records: 18265
+Number of cities: 5
+Start date: 2015-01-01
+End date: 2024-12-31
+
+4. MACHINE-LEARNING ALGORITHMS
+
+Linear Regression
+Random Forest
+XGBoost
+
+5. MODEL EVALUATION
+
+Average Test MAE: 1.036
+Average Test RMSE: 1.418
+Average Test R2: 0.886
+
+6. FORECASTING
+
+Forecast horizon: Seven days
+Forecast cities: 5
+Forecast records: 35
+
+7. TECHNOLOGIES
+
+Python, Pandas, NumPy, Matplotlib, Seaborn,
+Scikit-learn, XGBoost, Joblib and Flask.
+
+8. DATA LIMITATION
+
+The historical dataset ends on 31 December 2024.
+The generated seven-day forecast is a historical demonstration,
+not a live weather forecast.
+
+9. CONCLUSION
+
+The project demonstrates historical weather analysis,
+machine-learning model comparison, temperature prediction,
+and a prototype web application.

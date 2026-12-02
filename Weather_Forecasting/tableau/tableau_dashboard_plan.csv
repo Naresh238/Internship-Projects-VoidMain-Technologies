@@ -1,0 +1,4 @@
+Dashboard,Visualization,Dataset
+Weather Forecast Overview,Actual vs Predicted Temperature,tableau_forecast_dashboard.csv
+City Performance Analysis,City-wise MAE and RMSE,tableau_city_summary.csv
+Forecast Horizon Analysis,MAE by Forecast Day,tableau_horizon_summary.csv

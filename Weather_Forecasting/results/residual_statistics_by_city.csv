@@ -1,0 +1,6 @@
+City,Mean_Residual,Residual_Std,Minimum_Residual,Maximum_Residual
+Bengaluru,0.029,1.013,-4.849,4.09
+Chennai,0.135,1.044,-4.071,5.114
+Delhi,0.171,2.195,-8.095,8.304
+Hyderabad,0.068,1.332,-5.92,4.502
+Mumbai,0.094,1.201,-4.654,6.18

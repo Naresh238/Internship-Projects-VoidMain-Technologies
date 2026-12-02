@@ -1,0 +1,11 @@
+Metric,Value
+Historical records,18265.0
+Number of cities,5.0
+Training records,9060.0
+Validation records,3620.0
+Testing records,5445.0
+Number of final models,7.0
+Number of forecast records,35.0
+Average MAE,1.04
+Average RMSE,1.423
+Average R2,0.885
