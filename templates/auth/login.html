@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Traffic Accident Analysis | Login</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/london_theme.css') }}">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #10264a, #1769aa 55%, #16866b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            overflow-x: hidden;
+        }
+
+        .page-layout {
+            width: 100%;
+            max-width: 1050px;
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 70px rgba(0,0,0,.3);
+        }
+
+        .london-panel {
+            position: relative;
+            min-height: 570px;
+            padding: 55px 45px;
+            color: white;
+            background:
+                linear-gradient(160deg, rgba(16,38,74,.94), rgba(23,105,170,.88)),
+                repeating-linear-gradient(90deg, transparent 0 45px, rgba(255,255,255,.08) 46px 48px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+        }
+
+        .brand {
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .london-panel h1 {
+            color: white;
+            font-size: clamp(32px, 4vw, 48px);
+            line-height: 1.15;
+            margin: 35px 0 18px;
+        }
+
+        .london-panel p {
+            color: #e5efff;
+            line-height: 1.8;
+            max-width: 420px;
+        }
+
+        .landmarks {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .landmark {
+            background: rgba(255,255,255,.14);
+            border: 1px solid rgba(255,255,255,.25);
+            border-radius: 30px;
+            padding: 10px 15px;
+            font-size: 13px;
+        }
+
+        .london-art {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 145px;
+            opacity: .2;
+            background:
+                linear-gradient(to top, #ffffff 0 55%, transparent 56%),
+                repeating-linear-gradient(90deg, transparent 0 35px, #ffffff 36px 58px, transparent 59px 75px);
+            clip-path: polygon(0 65%, 8% 65%, 8% 35%, 15% 35%, 15% 60%,
+            24% 60%, 24% 15%, 28% 15%, 28% 0, 32% 15%, 32% 60%,
+            43% 60%, 43% 30%, 50% 30%, 50% 60%, 60% 60%, 60% 20%,
+            65% 20%, 65% 60%, 76% 60%, 76% 38%, 83% 38%, 83% 60%,
+            100% 60%, 100% 100%, 0 100%);
+        }
+
+        .login-panel {
+            padding: 55px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-panel h2 {
+            color: #10264a;
+            font-size: 30px;
+            margin: 0 0 10px;
+        }
+
+        .subtitle {
+            color: #718096;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            color: #263b59;
+            font-weight: 700;
+            margin: 17px 0 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px !important;
+            border: 1px solid #d4dfec !important;
+            border-radius: 10px !important;
+            font-size: 15px;
+            background: #f8fbff;
+        }
+
+        input:focus {
+            outline: 2px solid #1769aa;
+            background: white;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 27px;
+            padding: 15px !important;
+            border-radius: 10px !important;
+            background: linear-gradient(100deg, #e63946, #f06a42) !important;
+            font-size: 16px;
+        }
+
+        .message {
+            color: #c62836;
+            background: #fff0f1;
+            border: 1px solid #ffd1d5;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .login-footer {
+            margin-top: 28px;
+            text-align: center;
+            color: #8290a3;
+            font-size: 12px;
+        }
+
+        .red-line {
+            width: 55px;
+            height: 5px;
+            border-radius: 5px;
+            background: #e63946;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 760px) {
+            .page-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .london-panel {
+                min-height: 300px;
+                padding: 35px 28px;
+            }
+
+            .login-panel {
+                padding: 38px 28px;
+            }
+
+            .london-panel h1 {
+                font-size: 32px;
+                margin: 25px 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page-layout">
+
+    <section class="london-panel">
+
+        <div class="brand">London Road Safety Intelligence</div>
+
+        <div>
+            <h1>Traffic Accident<br>Analysis System</h1>
+
+            <p>
+                Explore UK road accident patterns, understand accident
+                severity, discover high-risk locations and analyse
+                historical road safety data from 2023 to 2025.
+            </p>
+
+            <div class="landmarks">
+                <span class="landmark">London</span>
+                <span class="landmark">Big Ben</span>
+                <span class="landmark">Tower Bridge</span>
+                <span class="landmark">Road Safety</span>
+            </div>
+        </div>
+
+        <div class="brand">UK Traffic Data | 2023–2025</div>
+        <div class="london-art"></div>
+
+    </section>
+
+    <section class="login-panel">
+
+        <div class="red-line"></div>
+
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Sign in to access your traffic analysis dashboard.</p>
+
+        {% with messages = get_flashed_messages() %}
+            {% for message in messages %}
+                <p class="message">{{ message }}</p>
+            {% endfor %}
+        {% endwith %}
+
+        <form method="POST" action="{{ url_for('login') }}">
+
+            <label for="username">Username</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username"
+                autocomplete="username"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Sign In to Dashboard</button>
+
+        </form>
+
+        <div class="login-footer">
+            Traffic Accident Analysis and Visualization<br>
+            London-inspired interface
+        </div>
+
+    </section>
+
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
+

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK Accident Severity Classifier</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 35px 18px;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+
+        .back {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 30px;
+            background: #0f172a;
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px;
+            font-size: 28px;
+        }
+
+        .hero p {
+            margin: 0;
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .notice {
+            padding: 17px 20px;
+            margin-bottom: 22px;
+            background: #fff7ed;
+            border: 1px solid #fed7aa;
+            border-left: 5px solid #ea580c;
+            border-radius: 9px;
+            line-height: 1.7;
+            color: #7c2d12;
+        }
+
+        .panel {
+            background: white;
+            padding: 28px;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+
+        .panel h2 {
+            margin: 0 0 8px;
+            color: #0f172a;
+            font-size: 21px;
+        }
+
+        .panel-description {
+            color: #64748b;
+            margin: 0 0 25px;
+            line-height: 1.6;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .field {
+            min-width: 0;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #334155;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        select {
+            width: 100%;
+            min-height: 45px;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            background: white;
+            color: #1e293b;
+            font-size: 15px;
+        }
+
+        select:focus {
+            outline: 3px solid #bfdbfe;
+            border-color: #2563eb;
+        }
+
+        .submit-button {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 14px 25px;
+            border: 0;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .submit-button:hover {
+            background: #1d4ed8;
+        }
+
+        .result {
+            margin-top: 24px;
+            padding: 24px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+        }
+
+        .result h2 {
+            margin-top: 0;
+            color: #1e40af;
+        }
+
+        .probability-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            margin: 15px 0 7px;
+            font-size: 14px;
+        }
+
+        .probability-track {
+            height: 10px;
+            overflow: hidden;
+            background: #dbeafe;
+            border-radius: 20px;
+        }
+
+        .probability-fill {
+            height: 100%;
+            background: #2563eb;
+            border-radius: 20px;
+        }
+
+        .error {
+            margin-top: 20px;
+            padding: 14px;
+            color: #991b1b;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-radius: 8px;
+        }
+
+        .footer-note {
+            margin-top: 20px;
+            color: #64748b;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 18px 12px;
+            }
+
+            .hero, .panel {
+                padding: 20px;
+            }
+
+            .hero h1 {
+                font-size: 23px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .submit-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="topbar">
+        <a class="back" href="{{ url_for('dashboard') }}">&#8592; Back to Dashboard</a>
+    </div>
+
+    <header class="hero">
+        <h1>UK Accident Severity Classifier</h1>
+        <p>
+            Enter road, environmental and time-related conditions
+            to classify recorded accident severity.
+        </p>
+    </header>
+
+    <div class="notice">
+        <strong>Important limitation:</strong>
+        This educational model classifies observed accident severity from recorded
+        collision context. It is not a guaranteed pre-crash prediction or a
+        safety-critical decision tool. Fatal-class precision was approximately
+        4% in the evaluation, so predictions may contain many false positives.
+    </div>
+
+    <section class="panel">
+        <h2>Accident Conditions</h2>
+        <p class="panel-description">
+            Select a valid value for each of the 12 model input features.
+        </p>
+
+        <form method="POST">
+            <div class="grid">
+                {% for feature, values in feature_options.items() %}
+                <div class="field">
+                    <label for="{{ feature }}">
+                        {{ feature.replace('_', ' ').title() }}
+                    </label>
+
+                    <select id="{{ feature }}" name="{{ feature }}" required>
+                        {% for value in values %}
+                        <option value="{{ value }}"
+                            {% if form_values.get(feature, values[0]|string) == value|string %}selected{% endif %}>
+                            {{ value }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                {% endfor %}
+            </div>
+
+            <button class="submit-button" type="submit">
+                Classify Accident Severity
+            </button>
+        </form>
+    </section>
+
+    {% if prediction is not none %}
+    <section class="result">
+        <h2>Prediction: {{ prediction_label }}</h2>
+
+        <p>
+            <strong>Predicted severity code:</strong> {{ prediction }}
+        </p>
+
+        <h3>Class probabilities</h3>
+
+        {% for label, probability in probabilities.items() %}
+        <div class="probability-row">
+            <strong>{{ label }}</strong>
+            <strong>{{ "%.2f"|format(probability * 100) }}%</strong>
+        </div>
+
+        <div class="probability-track">
+            <div class="probability-fill"
+                 style="width: {{ probability * 100 }}%;">
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if error %}
+    <div class="error">
+        <strong>Classification error:</strong> {{ error }}
+    </div>
+    {% endif %}
+
+    <p class="footer-note">
+        Educational analysis only. Model outputs should not be used
+        as a substitute for professional road-safety assessment.
+    </p>
+
+</div>
+</body>
+</html>

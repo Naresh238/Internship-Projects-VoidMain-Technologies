@@ -1,0 +1,9 @@
+Metric,Value
+Mean Absolute Error,6.6042
+Root Mean Squared Error,9.0161
+R2 Score,0.9493
+Training Records,7644
+Testing Records,4248
+Model,Random Forest Regressor
+Forecast Method,One-step-ahead using previous actual observations
+Interval,5 minutes

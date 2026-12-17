@@ -1,0 +1,5 @@
+Metric,Value
+Accuracy,0.5496084708199951
+Macro F1,0.33180508405794185
+Training Records,205185.0
+Testing Records,101525.0

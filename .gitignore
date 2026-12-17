@@ -1,0 +1,118 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/*
+
+# Backups
+backup_*/
+app_backup_*.py
+app_before_*.py
+
+# Large database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Generated exports and reports
+exports/
+# Keep required hotspot assets; exclude other generated reports
+!reports/
+reports/*
+!reports/hotspots/
+reports/hotspots/*
+!reports/hotspots/accident_hotspots.csv
+!reports/hotspots/accident_hotspot_map.html
+!reports/hotspots/hotspot_summary.csv
+
+# Uploaded files
+uploads/*
+
+# Temporary files
+test_activity_log.csv
+next_step_inspection.txt
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary notebooks
+Untitled.ipynb
+
+# Backup source and template files
+*_backup*.py
+*_backup*.html
+*_backup*.css
+*_before_*.py
+*_before_*.html
+*_before_*.css
+*backup_*.html
+*backup_*.css
+
+# Notebook temporary files
+~$*.ipynb
+
+# Temporary notebooks
+Untitled.ipynb
+
+# Backup folders
+backup_*/
+backup*/
+
+# Backup source and template files
+*_backup*.py
+*_backup*.html
+*_backup*.css
+*_before_*.py
+*_before_*.html
+*_before_*.css
+*backup_*.html
+*backup_*.css
+
+# Temporary audit files
+audit_database.py
+
+# Additional deployment safety exclusions
+*.pyc
+*.bak
+*.rar
+integration_backups/
+database/
+
+# Include reports required by the integrated Flask application
+!reports/accident_forecasting/
+!reports/accident_forecasting/accident_forecast_2027.csv
+!reports/accident_forecasting/forecast_accuracy_metrics.csv
+
+!reports/accident_prediction/
+!reports/accident_prediction/model_metrics.csv
+!reports/accident_prediction/classification_report.csv
+
+!reports/weather/
+!reports/weather/yearly_weather_summary.csv
+
+!reports/traffic_flow/
+!reports/traffic_flow/traffic_flow_metrics.csv
+!reports/traffic_flow/traffic_flow_predictions.csv
+
+!reports/bengaluru/
+!reports/bengaluru/bengaluru_weather_yearly.csv
+!reports/bengaluru/bengaluru_weather_monthly.csv

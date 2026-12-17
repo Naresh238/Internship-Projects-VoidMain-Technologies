@@ -1,0 +1,916 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traffic Accident Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .dashboard-container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .dashboard-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .dashboard-heading h1 {
+            color: #173b6c;
+            font-size: 32px;
+        }
+
+        .dashboard-heading p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .section-heading {
+            color: #173b6c;
+            margin-top: 35px;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(220px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #173b6c;
+        }
+
+        .card h3 {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .number {
+            color: #173b6c;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .severity-section {
+            margin-top: 40px;
+        }
+
+        .chart-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 22px;
+            background: #173b6c;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .back-link:hover {
+            background: #15966a;
+        }
+
+        @media (max-width: 600px) {
+            .dashboard-container {
+                padding: 12px;
+            }
+
+            .dashboard-heading h1 {
+                font-size: 25px;
+            }
+
+            .number {
+                font-size: 25px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/london_theme.css') }}">
+
+<style>
+/* USER DASHBOARD COLOURFUL THEME */
+
+body {
+    background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 50%, #e0f2fe 100%);
+    color: #1e293b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.dashboard-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 28px;
+}
+
+.dashboard-heading {
+    background: linear-gradient(120deg, #172554, #3730a3, #6d28d9);
+    color: white;
+    padding: 32px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 12px 30px rgba(49, 46, 129, .22);
+}
+
+.dashboard-heading h1,
+.dashboard-heading h2,
+.dashboard-heading p {
+    color: white;
+}
+
+h1, h2, h3 {
+    color: #172554;
+    font-weight: 700;
+}
+
+h2 {
+    border-left: 5px solid #6366f1;
+    padding-left: 13px;
+    margin-top: 30px;
+}
+
+.user-module-nav {
+    background: linear-gradient(100deg, #172554, #4338ca, #6d28d9);
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(49, 46, 129, .20);
+}
+
+.user-module-nav a {
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+.user-module-nav a:hover {
+    background: #ffffff;
+    color: #4338ca;
+    transform: translateY(-2px);
+}
+
+.stat-card,
+.stat-card:nth-child(n),
+.chart-card,
+.chart-container,
+.dashboard-card,
+.filter-section,
+.filter-card,
+section:has(.plotly-graph-div) {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, .07);
+}
+
+.stat-card,
+.chart-card,
+.dashboard-card {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.stat-card:hover,
+.chart-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(49, 46, 129, .13);
+}
+
+input, select, textarea {
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 9px !important;
+    padding: 10px !important;
+    background: #ffffff !important;
+    color: #1e293b !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, .15);
+}
+
+button, input[type="submit"], .btn {
+    background: linear-gradient(110deg, #4338ca, #7c3aed);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .2s, box-shadow .2s;
+}
+
+button:hover, input[type="submit"]:hover, .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(79, 70, 229, .25);
+}
+
+a {
+    transition: color .2s ease;
+}
+
+iframe {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .10);
+    background: white;
+}
+
+.plotly-graph-div {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 28px 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#accident-overview,
+#historical-analysis,
+#environmental-road-analysis,
+#severity-vehicle-analysis,
+#geographical-analysis,
+#user-reports {
+    scroll-margin-top: 95px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 14px;
+    }
+
+    .dashboard-heading {
+        padding: 22px;
+        border-radius: 14px;
+    }
+
+    .user-module-nav {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+    {% if session.get('role') == 'admin' %}
+    {% include 'admin/_navigation.html' %}
+{% endif %}
+
+    <main class="dashboard-container">
+
+        <!-- Dashboard Heading -->
+        <section class="dashboard-heading">
+
+            <h1>Traffic Accident Dashboard</h1>
+
+            <p>UK Traffic Accident Analysis (2023â€“2025)</p>
+
+        </section>
+
+
+
+        <!-- USER MODULE NAVIGATION -->
+        <nav id="user-module-navigation"
+     class="user-module-nav"
+     aria-label="User Module Navigation">
+
+    <a href="#accident-overview">1. Accident Overview</a>
+    <a href="#historical-analysis">2. Historical Analysis</a>
+    <a href="#environmental-road-analysis">3. Environmental & Road</a>
+    <a href="#severity-vehicle-analysis">4. Severity & Vehicles</a>
+    <a href="#geographical-analysis">5. Geographical Analysis</a>
+    <a href="#user-reports">6. Reports</a>
+    <a href="{{ url_for('accident_severity_classifier') }}">7. Severity Classifier</a>
+
+</nav>
+
+        <style>
+            
+        /* Sticky User Module top navigation */
+        .user-module-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 18px 0 25px;
+            padding: 12px;
+            overflow-x: auto;
+            background: #173b6c;
+            border-radius: 12px;
+            box-shadow: 0 5px 16px rgba(15, 23, 42, 0.18);
+            scrollbar-width: thin;
+        }
+
+        .user-module-nav a {
+            flex: 1 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 42px;
+            padding: 10px 13px;
+            border-radius: 8px;
+            color: #ffffff;
+            text-decoration: none;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: background .2s, color .2s;
+        }
+
+        .user-module-nav a:hover {
+            background: #ffffff;
+            color: #173b6c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .user-module-nav ~ * {
+            scroll-margin-top: 85px;
+        }
+
+        @media (max-width: 900px) {
+            .user-module-nav {
+                justify-content: flex-start;
+            }
+
+            .user-module-nav a {
+                flex: 0 0 auto;
+            }
+        }
+
+.module-nav-card {
+                display: flex;
+                flex-direction: column;
+                gap: 7px;
+                padding: 18px;
+                min-height: 125px;
+                text-decoration: none;
+                color: #173b6c;
+                background: #ffffff;
+                border: 1px solid #dbe4f0;
+                border-radius: 13px;
+                box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+                transition: transform .2s, box-shadow .2s;
+            }
+
+            .module-nav-card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+                color: #15966a;
+            }
+
+            .module-nav-card span {
+                font-size: 25px;
+            }
+
+            .module-nav-card strong {
+                font-size: 15px;
+            }
+
+            .module-nav-card small {
+                color: #64748b;
+                font-size: 12px;
+            }
+
+            #accident-overview,
+            #historical-analysis,
+            #environmental-road-analysis,
+            #severity-vehicle-analysis,
+            #geographical-analysis,
+            #user-reports {
+                scroll-margin-top: 25px;
+            }
+        </style>
+
+        <!-- HISTORICAL ACCIDENT FILTERS -->
+        <section id="historical-analysis" class="chart-card" style="margin-bottom: 30px;">
+            <h2 class="section-heading" style="margin-top: 0;">
+                Historical Accident Filters
+            </h2>
+
+            <form method="GET" action="{{ url_for('dashboard') }}"
+                  class="row g-3 align-items-end">
+
+                <div class="col-md-3">
+                    <label for="year" class="form-label">Year</label>
+                    <select name="year" id="year" class="form-select">
+                        <option value="">All Years</option>
+                        {% for year in year_options %}
+                        <option value="{{ year }}"
+                            {% if selected_year == year %}selected{% endif %}>
+                            {{ year }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label for="start_date" class="form-label">Start Date</label>
+                    <input type="date" name="start_date" id="start_date"
+                           class="form-control" value="{{ start_date }}">
+                </div>
+
+                <div class="col-md-3">
+                    <label for="end_date" class="form-label">End Date</label>
+                    <input type="date" name="end_date" id="end_date"
+                           class="form-control" value="{{ end_date }}">
+                </div>
+
+                <div class="col-md-3">
+                    <label for="authority" class="form-label">Local Authority</label>
+                    <select name="authority" id="authority" class="form-select">
+                        <option value="">All Authorities</option>
+                        {% for authority in authority_options %}
+                        <option value="{{ authority }}"
+                            {% if selected_authority == authority %}selected{% endif %}>
+                            {{ authority }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label for="severity" class="form-label">Accident Severity</label>
+                    <select name="severity" id="severity" class="form-select">
+                        <option value="">All Severities</option>
+                        <option value="1" {% if selected_severity == "1" %}selected{% endif %}>Fatal</option>
+                        <option value="2" {% if selected_severity == "2" %}selected{% endif %}>Serious</option>
+                        <option value="3" {% if selected_severity == "3" %}selected{% endif %}>Slight</option>
+                    </select>
+                </div>
+
+                <div class="col-12 d-flex gap-2">
+                    <button type="submit" class="btn btn-primary">
+                        Apply Filters
+                    </button>
+                    <a href="{{ url_for('dashboard') }}"
+                       class="btn btn-outline-secondary">
+                        Clear Filters
+                    </a>
+                </div>
+            </form>
+        </section>
+
+        <!-- Overall Statistics -->
+        <section id="accident-overview">
+
+            <h2 class="section-heading">
+                Overall Statistics
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Accidents</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(total_accidents) }}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Total Vehicles</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(total_vehicles) }}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Total Casualties</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(total_casualties) }}
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Accident Severity Statistics -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Accident Severity Analysis
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Fatal Accidents</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(severity_data[1]["count"]) }}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Serious Accidents</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(severity_data[2]["count"]) }}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Slight Accidents</h3>
+
+                    <div class="number">
+                        {{ "{:,}".format(severity_data[3]["count"]) }}
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Accident Severity Doughnut Chart -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Accident Severity Visualization
+            </h2>
+
+            <div class="chart-card">
+
+                {{ severity_chart }}
+
+            </div>
+
+        </section>
+
+
+        <!-- Yearly Accident Trends -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Yearly Accident Trends
+            </h2>
+
+            <div class="chart-card">
+
+                {{ yearly_chart }}
+
+            </div>
+
+        </section>
+
+
+        <!-- Monthly Accident Trends -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Monthly Accident Trends
+            </h2>
+
+            <div class="chart-card">
+
+                {{ monthly_chart }}
+
+            </div>
+
+        </section>
+
+
+        <!-- Accident Analysis by Day of Week -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Accident Analysis by Day of Week
+            </h2>
+
+            <div class="chart-card">
+
+                {{ weekday_chart }}
+
+            </div>
+
+        </section>
+
+
+        <!-- Hourly Accident Patterns -->
+        <section class="chart-section">
+            <h2 class="section-heading">
+                Hourly Accident Patterns
+            </h2>
+            <div class="chart-card">
+                {{ hourly_chart }}
+            </div>
+        </section>
+
+        <!-- Accident Analysis by Weather Conditions -->
+        <section id="environmental-road-analysis" class="severity-section">
+
+            <h2 class="section-heading">
+                Accident Analysis by Weather Conditions
+            </h2>
+
+            <div class="chart-card">
+
+                {{ weather_chart }}
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Lighting Conditions Analysis -->
+        <section class="chart-section">
+            <h2 class="section-heading">Lighting Condition Analysis</h2>
+            <div class="chart-card">
+                {{ lighting_chart }}
+            </div>
+        </section>
+
+        <!-- Road Type Analysis -->
+        <section class="chart-section">
+            <h2 class="section-heading">Road Type Analysis</h2>
+            <div class="chart-card">
+                {{ road_type_chart }}
+            </div>
+        </section>
+
+        <!-- Speed Limit Analysis -->
+        <section class="chart-section">
+            <h2 class="section-heading">Speed Limit Categories</h2>
+            <div class="chart-card">
+                {{ speed_limit_chart }}
+            </div>
+        </section>
+
+        <!-- Accident Analysis by Road Surface Conditions -->
+        <section class="severity-section">
+
+            <h2 class="section-heading">
+                Accident Analysis by Road Surface Conditions
+            </h2>
+
+            <div class="chart-card">
+
+                {{ road_surface_chart }}
+
+            </div>
+
+        </section>
+
+
+
+
+        <!-- UK ACCIDENT SEVERITY CLASSIFIER -->
+        <section class="chart-section">
+            <div class="chart-card" style="padding: 22px; margin-bottom: 25px;">
+                <h2 class="section-heading">UK Accident Severity Classifier</h2>
+                <p>Classify recorded accident severity using road and environmental conditions.</p>
+                <a href="{{ url_for('accident_severity_classifier') }}"
+                   style="display: inline-block; padding: 12px 22px;
+                          background: #2563eb; color: white;
+                          text-decoration: none; border-radius: 7px;">
+                    Open Severity Classifier
+                </a>
+            </div>
+        </section>
+
+        <!-- Casualty Age Group Analysis -->
+        <section id="severity-vehicle-analysis" class="chart-section">
+            <h2 class="section-heading">Casualty Distribution by Age Group</h2>
+            <div class="chart-card">
+                {{ casualty_age_chart }}
+            </div>
+        </section>
+
+        <!-- Casualty Gender Analysis -->
+        <section class="chart-section">
+            <h2 class="section-heading">Casualty Distribution by Gender</h2>
+            <div class="chart-card">
+                {{ casualty_gender_chart }}
+            </div>
+        </section>
+
+        <!-- Vehicle Type Analysis -->
+        <section class="chart-section">
+            <h2 class="section-heading">Vehicle Type Analysis</h2>
+            <div class="chart-card">
+                {{ vehicle_type_chart }}
+            </div>
+        </section>
+
+
+
+        <!-- SEVERITY COMPARISON BY WEATHER -->
+        <section class="chart-section">
+            <h2 class="section-heading">
+                Accident Severity Comparison by Weather
+            </h2>
+            <div class="chart-card">
+                {{ weather_severity_chart }}
+            </div>
+        </section>
+
+        <!-- SEVERITY COMPARISON BY LIGHTING -->
+        <section class="chart-section">
+            <h2 class="section-heading">
+                Accident Severity Comparison by Lighting
+            </h2>
+            <div class="chart-card">
+                {{ lighting_severity_chart }}
+            </div>
+        </section>
+
+        <!-- SEVERITY COMPARISON BY ROAD TYPE -->
+        <section class="chart-section">
+            <h2 class="section-heading">
+                Accident Severity Comparison by Road Type
+            </h2>
+            <div class="chart-card">
+                {{ road_type_severity_chart }}
+            </div>
+        </section>
+
+        <!-- SEVERITY COMPARISON BY SPEED LIMIT -->
+        <section class="chart-section">
+            <h2 class="section-heading">
+                Accident Severity Comparison by Speed Limit
+            </h2>
+            <div class="chart-card">
+                {{ speed_limit_severity_chart }}
+            </div>
+        </section>
+
+        <!-- GEOGRAPHICAL ACCIDENT ANALYSIS -->
+        <section id="geographical-analysis" class="chart-section">
+            <h2 class="section-heading">
+                Geographical Accident Analysis
+            </h2>
+
+            <div class="chart-card">
+                <p>
+                    Explore filtered accident locations, accident density
+                    and DBSCAN hotspot clusters. The map uses the same
+                    year, date, severity and authority filters selected above.
+                </p>
+
+                <div style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 15px;
+                    margin: 15px 0;
+                    color: #334155;
+                    font-size: 14px;">
+                    <span>?? Hotspot clusters</span>
+                    <span>??? Accident density heatmap</span>
+                    <span>?? Accident location markers</span>
+                </div>
+
+                <iframe
+                    src="{{ url_for(
+                        'dashboard_geography_map',
+                        year=selected_year,
+                        start_date=start_date,
+                        end_date=end_date,
+                        severity=selected_severity,
+                        authority=selected_authority
+                    ) }}"
+                    title="Filtered Accident Geographical Analysis"
+                    loading="lazy"
+                    style="
+                        width: 100%;
+                        height: 650px;
+                        border: 0;
+                        border-radius: 10px;
+                        background: #f8fafc;">
+                </iframe>
+            </div>
+        </section>
+
+
+        <!-- USER REPORTS -->
+        <section id="user-reports" class="chart-section">
+            <h2 class="section-heading">Reports & Analytical Summaries</h2>
+
+            <div class="chart-card">
+                <p>
+                    Download analytical reports using the same year, date,
+                    severity and local authority filters selected above.
+                </p>
+
+                <div class="cards">
+                    <div class="card">
+                        <h3>Analytical Summary</h3>
+                        <p>
+                            Review total accidents, fatal, serious and slight
+                            accidents, casualties and vehicles.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Filtered CSV Export</h3>
+                        <p>
+                            Download all accident records matching your
+                            selected dashboard filters.
+                        </p>
+
+                        <a class="back-link"
+                           href="{{ url_for(
+                               'export_user_report',
+                               file_format='csv',
+                               year=selected_year,
+                               start_date=start_date,
+                               end_date=end_date,
+                               severity=selected_severity,
+                               authority=selected_authority
+                           ) }}">
+                            Download CSV
+                        </a>
+                    </div>
+
+                    <div class="card">
+                        <h3>PDF Analytical Report</h3>
+                        <p>
+                            Download a formatted report with filtered
+                            statistics and up to 100 matching records.
+                        </p>
+
+                        <a class="back-link"
+                           href="{{ url_for(
+                               'export_user_report',
+                               file_format='pdf',
+                               year=selected_year,
+                               start_date=start_date,
+                               end_date=end_date,
+                               severity=selected_severity,
+                               authority=selected_authority
+                           ) }}">
+                            Download PDF
+                        </a>
+                    </div>
+                </div>
+
+                <p style="margin-top: 18px; color: #64748b;">
+                    Reports automatically use the filters applied in
+                    Historical Accident Analysis.
+                </p>
+            </div>
+        </section>
+
+        <!-- Back to Home -->
+        <a href="/" class="back-link">
+            Back to Home
+        </a>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,89 @@
+﻿<style>
+    .admin-navigation {
+        background: #10264a;
+        padding: 12px 25px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        align-items: center;
+        box-shadow: 0 3px 10px rgba(0,0,0,.12);
+    }
+
+    .admin-navigation a {
+        color: #eaf2fb;
+        text-decoration: none;
+        padding: 10px 14px;
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: 600;
+        transition: .2s ease;
+    }
+
+    .admin-navigation a:hover {
+        background: #1769aa;
+        color: white;
+    }
+
+    .admin-navigation a.active {
+        background: #15966a;
+        color: white;
+    }
+
+    @media (max-width: 650px) {
+        .admin-navigation {
+            padding: 10px;
+            gap: 5px;
+        }
+
+        .admin-navigation a {
+            padding: 9px 10px;
+            font-size: 13px;
+        }
+    }
+</style>
+
+<nav class="admin-navigation" aria-label="Admin navigation">
+
+    <a href="{{ url_for('admin_dashboard') }}"
+       class="{% if request.endpoint == 'admin_dashboard' %}active{% endif %}">
+        Dashboard
+    </a>
+
+    <a href="{{ url_for('admin_datasets') }}"
+       class="{% if request.endpoint == 'admin_datasets' and request.args.get('view') != 'reports' %}active{% endif %}">
+        Dataset Management
+    </a>
+
+    <a href="{{ url_for('dashboard') }}"
+       class="{% if request.endpoint == 'dashboard' %}active{% endif %}">
+        Accident Analytics
+    </a>
+
+    <a href="{{ url_for('hotspots') }}"
+       class="{% if request.endpoint == 'hotspots' %}active{% endif %}">
+        Hotspot Analysis
+    </a>
+
+    <a href="{{ url_for('admin_reports') }}"
+       class="{% if request.endpoint == 'admin_reports' %}active{% endif %}">
+        Reports &amp; Exports
+    </a>
+
+    <a href="{{ url_for('admin_activity_logs') }}"
+       class="{% if request.endpoint == 'admin_activity_logs' %}active{% endif %}">
+        Activity Logs
+    </a>
+
+    <a href="{{ url_for('change_password') }}"
+       class="{% if request.endpoint == 'change_password' %}active{% endif %}">
+        Change Password
+    </a>
+
+
+    <a href="{{ url_for('advanced_analytics') }}"
+       class="{% if request.endpoint == 'advanced_analytics' %}active{% endif %}">
+        Advanced Analytics
+    </a>
+
+</nav>
+

@@ -1,0 +1,649 @@
+﻿:root {
+    --london-navy: #10264a;
+    --london-blue: #1769aa;
+    --london-red: #e63946;
+    --london-gold: #ffbe0b;
+    --london-green: #16866b;
+    --london-white: #ffffff;
+    --london-bg: #eef4fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    background:
+        radial-gradient(circle at 8% 10%, rgba(255,190,11,.18), transparent 24%),
+        radial-gradient(circle at 92% 15%, rgba(230,57,70,.12), transparent 25%),
+        linear-gradient(135deg, #edf5ff, #fff7f0 55%, #eaf8f5) !important;
+    color: #203047 !important;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(110deg, #10264a, #1769aa 65%, #16866b) !important;
+    color: white !important;
+    border-bottom: 5px solid var(--london-red);
+    box-shadow: 0 5px 20px rgba(16,38,74,.2);
+}
+
+header h1, header h2, header h3 {
+    color: white !important;
+}
+
+header a, nav a {
+    color: white !important;
+}
+
+.container, main, .content, .dashboard-container {
+    max-width: 1250px;
+}
+
+h1, h2, h3 {
+    color: var(--london-navy);
+}
+
+.card, .stat-card, .panel, .login-container, .login-box {
+    background: rgba(255,255,255,.96) !important;
+    border: 1px solid #dce7f4 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 25px rgba(16,38,74,.09) !important;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover, .stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 30px rgba(16,38,74,.15) !important;
+}
+
+button, input[type="submit"], .btn, a.button {
+    background: linear-gradient(110deg, var(--london-red), #f05b45) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 11px 18px !important;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, input[type="submit"]:hover, .btn:hover, a.button:hover {
+    background: linear-gradient(110deg, #c92738, #df493b) !important;
+    transform: translateY(-1px);
+}
+
+a {
+    color: var(--london-blue);
+}
+
+input, select, textarea {
+    border: 1px solid #cbd8e8 !important;
+    border-radius: 8px !important;
+    padding: 10px !important;
+    max-width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid rgba(23,105,170,.2);
+    border-color: var(--london-blue) !important;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--london-navy) !important;
+    color: white !important;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e5edf5;
+}
+
+tr:nth-child(even) {
+    background: #f2f7fc;
+}
+
+footer {
+    color: #61728a;
+    padding: 24px;
+}
+
+.login-container, .login-box {
+    max-width: 440px;
+    margin: 55px auto;
+    padding: 32px;
+}
+
+.login-container h1, .login-box h1,
+.login-container h2, .login-box h2 {
+    text-align: center;
+}
+
+.london-banner {
+    background: linear-gradient(110deg, #10264a, #1769aa, #16866b);
+    color: white;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    border-left: 7px solid var(--london-red);
+}
+
+.london-banner h1, .london-banner h2, .london-banner p {
+    color: white !important;
+}
+
+.london-accent {
+    color: var(--london-red);
+    font-weight: 800;
+}
+
+@media (max-width: 700px) {
+    .container, main {
+        padding: 14px !important;
+    }
+
+    .card {
+        margin-bottom: 14px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* =========================================
+   LONDON COLOURFUL WEBSITE THEME - VERSION 2
+   ========================================= */
+
+:root {
+    --navy: #10264a;
+    --blue: #1769aa;
+    --red: #e63946;
+    --gold: #ffbe0b;
+    --green: #16866b;
+    --purple: #7655a6;
+    --orange: #f07835;
+    --light-blue: #eaf3ff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 5% 5%, rgba(255,190,11,.20), transparent 22%),
+        radial-gradient(circle at 95% 10%, rgba(230,57,70,.15), transparent 24%),
+        radial-gradient(circle at 50% 100%, rgba(22,134,107,.13), transparent 30%),
+        linear-gradient(135deg, #eaf3ff, #fff8f0 50%, #eaf8f4) !important;
+    color: #203047 !important;
+}
+
+/* Main headers and navigation */
+header, .header, .navbar, nav {
+    background: linear-gradient(110deg, #10264a, #1769aa 55%, #16866b) !important;
+    color: white !important;
+    border-bottom: 5px solid var(--red);
+    box-shadow: 0 6px 22px rgba(16,38,74,.20);
+}
+
+header h1, header h2, header h3,
+.header h1, .header h2,
+.navbar a, nav a {
+    color: white !important;
+}
+
+header a, .header a {
+    color: white !important;
+}
+
+/* Page containers */
+.container, main, .content, .dashboard-container {
+    position: relative;
+}
+
+/* Page titles */
+h1, h2, h3, .section-title, .welcome {
+    color: var(--navy);
+}
+
+.section-title {
+    border-left: 6px solid var(--red);
+    padding: 10px 15px;
+    background: linear-gradient(90deg, rgba(255,190,11,.18), transparent);
+    border-radius: 6px;
+}
+
+/* Dashboard cards */
+.cards, .dashboard-cards {
+    gap: 22px !important;
+}
+
+.card, .dashboard-card, .stat-card, .panel {
+    background: linear-gradient(145deg, #ffffff, #f2f7ff) !important;
+    border: 1px solid #d6e5f5 !important;
+    border-top: 5px solid var(--blue) !important;
+    border-radius: 17px !important;
+    box-shadow: 0 9px 25px rgba(16,38,74,.10) !important;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:nth-child(4n+1),
+.dashboard-card:nth-child(4n+1) {
+    border-top-color: var(--red) !important;
+}
+
+.card:nth-child(4n+2),
+.dashboard-card:nth-child(4n+2) {
+    border-top-color: var(--blue) !important;
+}
+
+.card:nth-child(4n+3),
+.dashboard-card:nth-child(4n+3) {
+    border-top-color: var(--green) !important;
+}
+
+.card:nth-child(4n),
+.dashboard-card:nth-child(4n) {
+    border-top-color: var(--gold) !important;
+}
+
+.card:hover, .dashboard-card:hover, .stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(16,38,74,.17) !important;
+}
+
+.card h3, .dashboard-card h3 {
+    color: var(--navy) !important;
+}
+
+/* Dashboard links and buttons */
+.card a, .dashboard-card a, .menu a,
+button, input[type="submit"], .btn, a.button {
+    display: inline-block;
+    background: linear-gradient(110deg, var(--red), #f07835) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 9px !important;
+    padding: 11px 18px !important;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: .2s ease;
+}
+
+.card a:hover, .dashboard-card a:hover,
+.menu a:hover, button:hover, .btn:hover {
+    background: linear-gradient(110deg, #bd2638, #dc542e) !important;
+    transform: translateY(-2px);
+}
+
+/* Secondary links */
+a {
+    transition: color .2s ease;
+}
+
+/* KPI and statistics sections */
+.stat-card:nth-child(4n+1) {
+    background: linear-gradient(135deg, #e63946, #f07835) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n+2) {
+    background: linear-gradient(135deg, #1769aa, #3697d5) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n+3) {
+    background: linear-gradient(135deg, #16866b, #35ae8b) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n) {
+    background: linear-gradient(135deg, #7655a6, #a17bc9) !important;
+    color: white !important;
+}
+
+.stat-card h1, .stat-card h2, .stat-card h3,
+.stat-card p, .stat-card span {
+    color: inherit !important;
+}
+
+/* Tables */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16,38,74,.08);
+}
+
+thead, th {
+    background: linear-gradient(100deg, var(--navy), var(--blue)) !important;
+    color: white !important;
+}
+
+tbody tr:nth-child(even) {
+    background: #eaf3ff !important;
+}
+
+tbody tr:nth-child(odd) {
+    background: #ffffff !important;
+}
+
+tbody tr:hover {
+    background: #fff1d1 !important;
+}
+
+/* Forms */
+input, select, textarea {
+    background: #ffffff !important;
+    border: 1px solid #c6d8eb !important;
+    border-radius: 9px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 3px rgba(23,105,170,.13);
+}
+
+/* Login page */
+.login-container, .login-box {
+    border-top: 6px solid var(--red) !important;
+}
+
+.login-panel {
+    background: linear-gradient(145deg, #ffffff, #f3f8ff);
+}
+
+.login-panel h2 {
+    color: var(--navy) !important;
+}
+
+/* Dataset management and report sections */
+.upload-section, .dataset-section, .report-section {
+    background: linear-gradient(135deg, #ffffff, #edf5ff) !important;
+    border-left: 5px solid var(--green);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Footer */
+footer, .footer {
+    background: linear-gradient(100deg, #10264a, #1769aa) !important;
+    color: white !important;
+    border-top: 4px solid var(--gold);
+    text-align: center;
+}
+
+footer p, .footer p {
+    color: white !important;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .cards, .dashboard-cards {
+        grid-template-columns: 1fr !important;
+    }
+
+    .container {
+        margin: 15px auto !important;
+        padding: 14px !important;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* =========================================
+   LONDON COLOURFUL WEBSITE THEME - VERSION 2
+   ========================================= */
+
+:root {
+    --navy: #10264a;
+    --blue: #1769aa;
+    --red: #e63946;
+    --gold: #ffbe0b;
+    --green: #16866b;
+    --purple: #7655a6;
+    --orange: #f07835;
+    --light-blue: #eaf3ff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 5% 5%, rgba(255,190,11,.20), transparent 22%),
+        radial-gradient(circle at 95% 10%, rgba(230,57,70,.15), transparent 24%),
+        radial-gradient(circle at 50% 100%, rgba(22,134,107,.13), transparent 30%),
+        linear-gradient(135deg, #eaf3ff, #fff8f0 50%, #eaf8f4) !important;
+    color: #203047 !important;
+}
+
+/* Main headers and navigation */
+header, .header, .navbar, nav {
+    background: linear-gradient(110deg, #10264a, #1769aa 55%, #16866b) !important;
+    color: white !important;
+    border-bottom: 5px solid var(--red);
+    box-shadow: 0 6px 22px rgba(16,38,74,.20);
+}
+
+header h1, header h2, header h3,
+.header h1, .header h2,
+.navbar a, nav a {
+    color: white !important;
+}
+
+header a, .header a {
+    color: white !important;
+}
+
+/* Page containers */
+.container, main, .content, .dashboard-container {
+    position: relative;
+}
+
+/* Page titles */
+h1, h2, h3, .section-title, .welcome {
+    color: var(--navy);
+}
+
+.section-title {
+    border-left: 6px solid var(--red);
+    padding: 10px 15px;
+    background: linear-gradient(90deg, rgba(255,190,11,.18), transparent);
+    border-radius: 6px;
+}
+
+/* Dashboard cards */
+.cards, .dashboard-cards {
+    gap: 22px !important;
+}
+
+.card, .dashboard-card, .stat-card, .panel {
+    background: linear-gradient(145deg, #ffffff, #f2f7ff) !important;
+    border: 1px solid #d6e5f5 !important;
+    border-top: 5px solid var(--blue) !important;
+    border-radius: 17px !important;
+    box-shadow: 0 9px 25px rgba(16,38,74,.10) !important;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:nth-child(4n+1),
+.dashboard-card:nth-child(4n+1) {
+    border-top-color: var(--red) !important;
+}
+
+.card:nth-child(4n+2),
+.dashboard-card:nth-child(4n+2) {
+    border-top-color: var(--blue) !important;
+}
+
+.card:nth-child(4n+3),
+.dashboard-card:nth-child(4n+3) {
+    border-top-color: var(--green) !important;
+}
+
+.card:nth-child(4n),
+.dashboard-card:nth-child(4n) {
+    border-top-color: var(--gold) !important;
+}
+
+.card:hover, .dashboard-card:hover, .stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(16,38,74,.17) !important;
+}
+
+.card h3, .dashboard-card h3 {
+    color: var(--navy) !important;
+}
+
+/* Dashboard links and buttons */
+.card a, .dashboard-card a, .menu a,
+button, input[type="submit"], .btn, a.button {
+    display: inline-block;
+    background: linear-gradient(110deg, var(--red), #f07835) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 9px !important;
+    padding: 11px 18px !important;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: .2s ease;
+}
+
+.card a:hover, .dashboard-card a:hover,
+.menu a:hover, button:hover, .btn:hover {
+    background: linear-gradient(110deg, #bd2638, #dc542e) !important;
+    transform: translateY(-2px);
+}
+
+/* Secondary links */
+a {
+    transition: color .2s ease;
+}
+
+/* KPI and statistics sections */
+.stat-card:nth-child(4n+1) {
+    background: linear-gradient(135deg, #e63946, #f07835) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n+2) {
+    background: linear-gradient(135deg, #1769aa, #3697d5) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n+3) {
+    background: linear-gradient(135deg, #16866b, #35ae8b) !important;
+    color: white !important;
+}
+
+.stat-card:nth-child(4n) {
+    background: linear-gradient(135deg, #7655a6, #a17bc9) !important;
+    color: white !important;
+}
+
+.stat-card h1, .stat-card h2, .stat-card h3,
+.stat-card p, .stat-card span {
+    color: inherit !important;
+}
+
+/* Tables */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16,38,74,.08);
+}
+
+thead, th {
+    background: linear-gradient(100deg, var(--navy), var(--blue)) !important;
+    color: white !important;
+}
+
+tbody tr:nth-child(even) {
+    background: #eaf3ff !important;
+}
+
+tbody tr:nth-child(odd) {
+    background: #ffffff !important;
+}
+
+tbody tr:hover {
+    background: #fff1d1 !important;
+}
+
+/* Forms */
+input, select, textarea {
+    background: #ffffff !important;
+    border: 1px solid #c6d8eb !important;
+    border-radius: 9px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 3px rgba(23,105,170,.13);
+}
+
+/* Login page */
+.login-container, .login-box {
+    border-top: 6px solid var(--red) !important;
+}
+
+.login-panel {
+    background: linear-gradient(145deg, #ffffff, #f3f8ff);
+}
+
+.login-panel h2 {
+    color: var(--navy) !important;
+}
+
+/* Dataset management and report sections */
+.upload-section, .dataset-section, .report-section {
+    background: linear-gradient(135deg, #ffffff, #edf5ff) !important;
+    border-left: 5px solid var(--green);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Footer */
+footer, .footer {
+    background: linear-gradient(100deg, #10264a, #1769aa) !important;
+    color: white !important;
+    border-top: 4px solid var(--gold);
+    text-align: center;
+}
+
+footer p, .footer p {
+    color: white !important;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .cards, .dashboard-cards {
+        grid-template-columns: 1fr !important;
+    }
+
+    .container {
+        margin: 15px auto !important;
+        padding: 14px !important;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
